@@ -36,6 +36,12 @@ In enterprise and government sales cycles, responding to a Request for Proposal 
 
 ---
 
+## Project Workflow
+
+<img width="1440" height="629" alt="image" src="https://github.com/user-attachments/assets/4fb3b232-85e1-46d8-b91d-9fbf6b0b4c85" />
+
+---
+
 ## 🛠️ Implementation Plan
 
 ### Step 1 – Data Collection
