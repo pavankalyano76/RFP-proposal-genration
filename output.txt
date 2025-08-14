@@ -1,0 +1,4212 @@
+======================================== Chunk 1 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 01 de julio 2024
+section_id: 01
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 21
+
+--- Content ---
+Fecha de autorización
+
+
+======================================== Chunk 2 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 1.1 Resumen ejecutivo
+section_id: 1.1
+chunk_type: hierarchical_section
+level: 2
+parent_section: 1
+is_parent: False
+chunk_size: 815
+
+--- Content ---
+VF México, es parte de la red global de microfinancieras de World Vision International y Vision Fund International, opera como una Sociedad Financiera de Objeto Múltiple (SOFOM) y planea evolucionar hacia una Sociedad Financiera Popular (SOFIPO). La organización se dedica a proporcionar servicios financieros y no financieros a comunidades vulnerables en México, promoviendo el desarrollo económico bajo principios cristianos. VF México cuenta con un Core Bancario basado en la nube y modular, donde están configurados productos, metodologías y sucursales y busca evaluar otras opciones disponibles en el mercado que puedan satisfacer tanto los requisitos operativos como estratégicos de una SOFOM como de una SOFIPO. Nuestro plazo para tener operando en producción el nuevo Core Bancario es 01 de octubre de 2025.
+
+
+======================================== Chunk 3 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 1.1.1 Alcances del Proyecto
+section_id: 1.1.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 1.1
+is_parent: False
+chunk_size: 440
+
+--- Content ---
+El objetivo principal es seleccionar una plataforma tecnológica de Core Bancario y un partner certificado en dicha plataforma, que garantice la eficiencia operativa y los cumplimientos normativos y de ciberseguridad, asegurando una transición sin problemas hacia una plataforma moderna y escalable. Se busca una solución que permita la integración con sistemas externos, acceso móvil, y un alto nivel de seguridad y disponibilidad (99.99%).
+
+
+======================================== Chunk 4 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 1.1.2 Requerimientos Clave
+section_id: 1.1.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 1.1
+is_parent: False
+chunk_size: 639
+
+--- Content ---
+La plataforma debe operar en la nube y bajo una contratación SaaS. Los requerimientos funcionales incluyen la gestión de productos financieros, clientes, créditos, garantías, pagos, seguros, y cualquier otro producto que como entidad SOFIPO podamos otorgar. Además, debe cumplir con los lineamientos normativos y de ciberseguridad que exigen las entidades regulatorias de México. Se enfatiza poder tener la capacidad y autonomía de las siguientes tareas: 1) parametrizar y configurar el sistema, 2) flexibilidad para crear o modificar flujos de trabajo, 3) extracción masiva de datos y, 4) integración con tecnologías existentes y futuras.
+
+
+======================================== Chunk 5 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 1.2 Acerca de VF México
+section_id: 1.2
+chunk_type: hierarchical_section
+level: 2
+parent_section: 1
+is_parent: False
+chunk_size: 1095
+
+--- Content ---
+VF México nace en 1997 como una Asociación Civil sin fines de lucro denominada Fundación Realidad AC, debido a su crecimiento y el cambio en las regulaciones nacionales, en 2011 inició el proceso de conversión a Sociedad Financiera de Objeto Múltiple (SOFOM), siendo así en 2014 su consolidación como VISION F MEXICO S.A. DE C.V. SOFOM ERN, operando programas de microcrédito en zonas urbanas y rurales económicamente y socialmente vulnerables, actualmente con presencia en 11 estados de la República Mexicana por medio de una red de 42 sucursales. VF México pertenece a la confraternidad de World Visión International y Vision Fund International misma que está conformada por 28 microfinancieras a nivel mundial. La misión de VF México es promover el desarrollo económico a la luz de valores cristianos, facilitando a mujeres y hombres el acceso a servicios financieros y no financieros, para mejorar la calidad de vida de las familias, buscando cambios que se vean reflejados en los niños y las niñas. Nuestra oferta comercial actual es: VF México tiene presencia en 9 estados de mayor pobreza
+
+
+======================================== Chunk 6 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 1.3 Antecedentes
+section_id: 1.3
+chunk_type: hierarchical_section
+level: 2
+parent_section: 1
+is_parent: False
+chunk_size: 600
+
+--- Content ---
+VF México cuenta con un Core Bancario basado en la nube y modular, en los que se tiene configurado los productos, metodologías y sucursales, pero con áreas oportunidad para soportar operaciones complejas para créditos, depósitos, extracción masiva de datos, devengamiento de intereses y generación de reportes financieros; por tales motivos, busca evaluar otras opciones disponibles en el mercado que puedan satisfacer tanto los requisitos operativos como estratégicos de una SOFOM como de una SOFIPO. Además, tenemos como fecha límite para reemplazar nuestro Core bancario el 1 de septiembre 2025. .
+
+
+======================================== Chunk 7 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 2 OBJETIVO
+section_id: 2
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 397
+
+--- Content ---
+El objetivo principal de este documento es establecer los lineamientos y requerimientos para la selección de una plataforma tecnológica de Corea Bancario en la nube y altamente modular capaz de soportar los temas regulatorios y de operación de una SOFOM y una SOFIPO, bajo un esquema SaaS, junto con un partner certificado en dicha plataforma que siga las mejores prácticas para su implementación.
+
+
+======================================== Chunk 8 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3 REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
+section_id: 3
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 863
+
+--- Content ---
+La solución propuesta de Core Bancario sea robusta y modular, en la nube que respalde las operaciones de una SOFOM y de una SOFIPO, facilitando el procesamiento de transacciones, la gestión de riesgos y el cumplimiento normativo y regulatorio. Estos aspectos son críticos para asegurar la estabilidad y el cumplimiento de las normativas vigentes. Esta plataforma debe tener la capacidad continua de adaptarse para integrar nuevos productos y servicios. Por ejemplo, debe estar preparada para gestionar créditos grupales e individuales, intermediar en la venta de seguros y, a futuro, ofrecer servicios como ahorro y pagos de remesas, tras la transición de VF México a SOFIPO. La implementación del Core Bancario deberá seguir metodologías ágiles y las mejores prácticas reconocidas para esta industria, desde el descubrimiento inicial hasta la operación continua.
+
+
+======================================== Chunk 9 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.1
+section_id: 3.1
+chunk_type: hierarchical_section
+level: 2
+parent_section: 3
+is_parent: False
+chunk_size: 30
+
+--- Content ---
+Gestión productos financieros.
+
+
+======================================== Chunk 10 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.1.1 Configuración de Producto de Créditos
+section_id: 3.1.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.1
+is_parent: False
+chunk_size: 947
+
+--- Content ---
+poder configurar características específicas por niveles de Producto de Crédito para SOFOM y SOFIPO, de manera jerárquica, productos padre y herencia de atributos a productos hijo. Se deberá poder configurar lo siguiente de manera enunciativa pero no limitada: a) Crédito Categoría: clasificación de productos. b) Mapeo Transaccional: estructura que identifica distintos eventos transaccionales que permiten una diferenciación para ubicar movimientos contables/transaccionales correctamente. c) Cargos: definición de cargos que se pueden aplicar según eventos dentro del ciclo de vida del contrato de préstamo. d) Penalizaciones: comisiones generadas automáticamente por liquidación anticipada o intereses: asignación de tasa de interés que generará intereses sobre el préstamo. e) Impuestos: definiciones de impuesto y a los cargos asociados al Crédito. f) Detallar otras variables de configuración para productos de crédito que tenga su sistema.
+
+
+======================================== Chunk 11 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.1.2 Configuración de Producto de captación
+section_id: 3.1.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.1
+is_parent: False
+chunk_size: 1297
+
+--- Content ---
+poder configurar características específicas por niveles de jerarquía; productos padre y herencia de atributos a productos hijo. Se deberá poder configurar lo siguiente de manera enunciativa pero no limitada: a) A la vista: I. Sin pago de interés. II. Con pago de interés y de Inversión. b) Cuentas de Inversión a plazo fijo: III. Con pago de capital + interés al final del periodo sin renovación automática. IV. Pago de interés al final del periodo y renovación de plazo del capital. V. Con disponibilidad inmediata y penalización de interés más comisión de retiro del plazo. c) Categoría: clasificación de productos. d) Mapeo Transaccional: estructura que identifica distintos eventos transaccionales que permiten una diferenciación para ubicar movimientos contables/transaccionales correctamente. e) Cargos: definición de cargos aplicados según eventos dentro del ciclo de vida del contrato de cuenta. f) Sobregiro de cuentas: especificación que permite a la cuenta corriente poseer balances negativos; asignaciones de límites. g) Intereses/rendimientos: asignación de tasa de interés que generará rendimientos en la cuenta. h) Impuestos: definiciones de impuesto y los cargos asociados a la cuenta. i) Detallar otras variables de configuración para productos de captación que tenga su sistema.
+
+
+======================================== Chunk 12 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.1.3 Configuración de Producto de Protección (Seguros)
+section_id: 3.1.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.1
+is_parent: False
+chunk_size: 671
+
+--- Content ---
+definición de características específicas por niveles de jerarquía; productos padre y herencia de atributos a productos hijo. Se deberá poder configurar lo siguiente de manera enunciativa pero no limitada: a) Categoría: clasificación de productos de Protección (Seguros). b) Mapeo Transaccional: estructura que identifica distintos eventos transaccionales que permiten una diferenciación para ubicar movimientos contables/transaccionales correctamente. c) Los relativos a la siniestrabilidad: definición de cargos aplicados por pagos de deducibles por valor prima del seguro. d) Detallar otras variables de configuración para productos de protección que tenga su sistema.
+
+
+======================================== Chunk 13 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.1
+section_id: 3.2.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 321
+
+--- Content ---
+Para SOFOM y SOFIPO, que la solución le permita a VF México, sin depender del proveedor, crear y configurar campos (ANEXO 1) para la captura de la información detallada requerida para los prospectos, clientes, avales y cónyuges, ya sea como persona física o moral, tanto para productos de crédito, captación o protección.
+
+
+======================================== Chunk 14 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.2 Manejo de cliente único, independientemente de la cantidad de productos
+section_id: 3.2.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 22
+
+--- Content ---
+que tenga contratados.
+
+
+======================================== Chunk 15 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.3
+section_id: 3.2.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 1237
+
+--- Content ---
+Pantallas de ingreso/captura de campos definidos en el punto 3.2.1. y almacenamientos de dichos datos, algunos ejemplos de información que se debe capturar son: a) Información básica. - Nombre, genero, dirección, teléfono, correo electrónico, estado civil, fecha de nacimiento, lugar de nacimiento (entidad federativa y país), identificaciones oficiales (credencial para votar vigente, pasaporte), número de seguro social, RFC, CURP, fotos varias del cliente (INE, domicilio, negocio, comprobantes de domicilio, etc.), geolocalización, etc. b) Información financiera. - Profesión u oficio, direcciones adicionales, empleadores o empleados e industria, ingreso, gastos, flujo de caja, etc. c) Información de Relaciones. - Vínculos con otros clientes pertenecientes a la institución financiera, tipo de relación/parentesco, etc. d) Conocimiento de cliente. - Datos básicos sobre el cliente en materia de “Know your Customer”, persona políticamente expuesta y definición de revisiones de información de cliente bajo una frecuencia específica, Score de crédito, listas negras, nivel de riesgo PLD. e) Información para impacto social. Número de niños en el hogar, captura de hijos, dependientes económicos, tipo de vivienda, escolaridad, etc.
+
+
+======================================== Chunk 16 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.4 Configurar validaciones sobre el campo configurado
+section_id: 3.2.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 40
+
+--- Content ---
+longitud, tipo, catálogo, máscaras, etc.
+
+
+======================================== Chunk 17 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.5
+section_id: 3.2.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 167
+
+--- Content ---
+Permitir configurar reglas de negocio para captura de campos anidados; por ejemplo, que dependiendo del tipo de forma de desembolso se desplieguen unos u otros campos.
+
+
+======================================== Chunk 18 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.6
+section_id: 3.2.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 261
+
+--- Content ---
+Permitir configurar reglas de negocio aplicables a cálculos que se debe realizar sobre uno o varios campos capturados; por ejemplo, llenar automáticamente el campo de número de niños en el hogar con base en la suma de dependientes económicos menores de 18 años.
+
+
+======================================== Chunk 19 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.7 Manejo de catálogos (ver ANEXO 2), por ejemplo
+section_id: 3.2.7
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 143
+
+--- Content ---
+a) Nacionalidad. b) Residencia: país, estados, municipios/delegaciones, código postal (catálogo SEPOMEX). c) Industria. d) Actividad económica.
+
+
+======================================== Chunk 20 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.8 Poder configurar los estados del prospecto, cliente, aval o cónyuge
+section_id: 3.2.8
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 104
+
+--- Content ---
+dependiendo de la etapa del flujo definido: activo-corriente, activo-moroso, quebrantado, inactivo, etc.
+
+
+======================================== Chunk 21 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.9
+section_id: 3.2.9
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 107
+
+--- Content ---
+Poder configurar flujos o acciones o tareas dependiente del estatus del prospecto, cliente, aval o cónyuge.
+
+
+======================================== Chunk 22 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.10 Alta, consulta y mantenimiento de prospectos, clientes, avales,
+section_id: 3.2.10
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 69
+
+--- Content ---
+cónyuges. Identificación el grupo activo al que pertenece el cliente.
+
+
+======================================== Chunk 23 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.11
+section_id: 3.2.11
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 79
+
+--- Content ---
+Para créditos Grupales, poder identificar el Grupo al que pertenece el cliente.
+
+
+======================================== Chunk 24 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.12
+section_id: 3.2.12
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 81
+
+--- Content ---
+Que se le pueda asociar a cada cliente un acuerdo de crédito o límite de crédito.
+
+
+======================================== Chunk 25 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.13
+section_id: 3.2.13
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 138
+
+--- Content ---
+Manejo de ciclo del cliente, es decir tener un campo donde se refleje el número de créditos principales que se le han otorgado al cliente.
+
+
+======================================== Chunk 26 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.2.14 Permitir que sistemas externos puedas hacer alta, baja y
+section_id: 3.2.14
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.2
+is_parent: False
+chunk_size: 165
+
+--- Content ---
+modificaciones de prospectos, clientes, avales y cónyuges en el Core Bancario por medio de API o servicios y para cualquiera de los datos de los campos configurados.
+
+
+======================================== Chunk 27 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.1
+section_id: 3.3.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.3
+is_parent: False
+chunk_size: 432
+
+--- Content ---
+Para SOFOM y SOFIPO, que la solución le permita a VF México, sin depender del proveedor, crear y configurar campos (ANEXO 3) para la captura de la información detallada requerida para los créditos grupales e individuales. Contar con un proceso de solicitud de crédito que se permita configurar las etapas requeridas por VF México: capturar, evaluar, aprobar, formalizar y desembolsar, tanto para créditos grupales como individuales.
+
+
+======================================== Chunk 28 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2
+section_id: 3.3.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.3
+is_parent: False
+chunk_size: 41
+
+--- Content ---
+Poder configurar los estados del crédito.
+
+
+======================================== Chunk 29 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.1
+section_id: 3.3.2.1
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 106
+
+--- Content ---
+Pantallas para poder capturar lo campos indicados en el numeral 3.3.1 y poder crear de contratos grupales.
+
+
+======================================== Chunk 30 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.2
+section_id: 3.3.2.2
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 76
+
+--- Content ---
+Otorgar créditos adicionales al crédito principal contratado por el cliente.
+
+
+======================================== Chunk 31 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.3
+section_id: 3.3.2.3
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 63
+
+--- Content ---
+Configurar reglas para el otorgamiento de créditos adicionales.
+
+
+======================================== Chunk 32 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.4 Para crédito grupal, permitir agregar o eliminar clientes cuando se
+section_id: 3.3.2.4
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+restructure el crédito de acuerdo con el nuevo número de integrantes y reconstruir de manera automática la tabla de amortización.
+
+
+======================================== Chunk 33 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.5 Alertas cuando rebasa el límite del crédito establecido sumando
+section_id: 3.3.2.5
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 21
+
+--- Content ---
+comisiones y seguros.
+
+
+======================================== Chunk 34 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.6
+section_id: 3.3.2.6
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 68
+
+--- Content ---
+Permitir pagos adelantados, anticipados y liquidaciones anticipadas.
+
+
+======================================== Chunk 35 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.8
+section_id: 3.3.2.8
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 88
+
+--- Content ---
+Permitir la recepción y registro de pagos, aunque el crédito esté castigado/quebrantado.
+
+
+======================================== Chunk 36 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.9 Permitir esquemas de cobranza como quitas, restructuras, aplazamientos
+section_id: 3.3.2.9
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 37
+
+--- Content ---
+de pagos, condonación de cuotas, etc.
+
+
+======================================== Chunk 37 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.10
+section_id: 3.3.2.10
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 36
+
+--- Content ---
+Contar con un Simulador de créditos.
+
+
+======================================== Chunk 38 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.11
+section_id: 3.3.2.11
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 28
+
+--- Content ---
+Administración de préstamos.
+
+
+======================================== Chunk 39 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.12
+section_id: 3.3.2.12
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 58
+
+--- Content ---
+Configurar reglas para la evaluación la capacidad de pago.
+
+
+======================================== Chunk 40 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.13
+section_id: 3.3.2.13
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 45
+
+--- Content ---
+Cálculo de intereses ordinarios y moratorios.
+
+
+======================================== Chunk 41 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.14 Proveer varios esquemas para el cálculo de intereses
+section_id: 3.3.2.14
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+con base en saldo inicial, con base en saldo insoluto, con base a días fijos por mes, con base en los días que tiene el mes, etc.
+
+
+======================================== Chunk 42 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.15
+section_id: 3.3.2.15
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 49
+
+--- Content ---
+Proveer varios métodos para el cálculo de cuotas.
+
+
+======================================== Chunk 43 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.16
+section_id: 3.3.2.16
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 98
+
+--- Content ---
+Facilidad para poder configurar si todas las cuotas de la tabla de amortización sean iguales o no.
+
+
+======================================== Chunk 44 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.17
+section_id: 3.3.2.17
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 134
+
+--- Content ---
+Otorgar monto y rango de tasa con base en una escalera de préstamos basada en el ciclo del cliente o días promedio de atraso promedio.
+
+
+======================================== Chunk 45 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.18
+section_id: 3.3.2.18
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 25
+
+--- Content ---
+Gestión de las Garantías.
+
+
+======================================== Chunk 46 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.19
+section_id: 3.3.2.19
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 39
+
+--- Content ---
+Seguimiento de la cartera de préstamos.
+
+
+======================================== Chunk 47 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.20
+section_id: 3.3.2.20
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 25
+
+--- Content ---
+Días y periodo de gracia.
+
+
+======================================== Chunk 48 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.22
+section_id: 3.3.2.22
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 118
+
+--- Content ---
+Poder dar de alta fondeadores, los montos a fondear y el destino de los créditos para los cuales debe tomar ese fondo.
+
+
+======================================== Chunk 49 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.23
+section_id: 3.3.2.23
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 120
+
+--- Content ---
+Poder registra para cada desembolso, el fondo o nombre del fondeador del cual se tomó el dinero para otorgar el crédito.
+
+
+======================================== Chunk 50 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.24
+section_id: 3.3.2.24
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 63
+
+--- Content ---
+Para créditos individuales validar que no haya avales cruzados.
+
+
+======================================== Chunk 51 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.25 Permitir que sistemas externos puedas hacer alta, baja y modificaciones
+section_id: 3.3.2.25
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+de créditos en el Core Bancario por medio de API o servicios y para cualquiera de los datos de los campos listados en el ANEXO 3.
+
+
+======================================== Chunk 52 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.26
+section_id: 3.3.2.26
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 210
+
+--- Content ---
+Para renovaciones de créditos, calcular la bonificación que se le dará a un cliente que quiere renovar su crédito principal con base en el comportamiento de los pagos del crédito principal que está finalizando.
+
+
+======================================== Chunk 53 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.3.2.27 Permitir configurar reglas que condicionen la renovación de un crédito;
+section_id: 3.3.2.27
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.3.2
+is_parent: False
+chunk_size: 67
+
+--- Content ---
+por ejemplo, no desembolsar si el crédito previo no está liquidado.
+
+
+======================================== Chunk 54 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.1
+section_id: 3.4.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 506
+
+--- Content ---
+Creación y configuración de campos para el registro de los pagos, como por ejemplo fecha y hora valor del pago, fecha y hora de aplicación del pago, Origen por el cual se realizó el pago (banco, TELECOMM, Oxxo, Paynet, etc.), canal de pago (por designar tesorería, por redondeo, pago no aplicado, por nota de crédito) forma del pago (efectivo, transferencia, tarjeta, etc.), folio de la transacción, municipio de aplicación, monto aplicado (desglosado), Id del pago o de transacción, estatus del pago, etc.
+
+
+======================================== Chunk 55 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.2
+section_id: 3.4.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 94
+
+--- Content ---
+Poder configurar la aplicación del pago con base en fecha valor o fecha de recepción del pago.
+
+
+======================================== Chunk 56 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.3
+section_id: 3.4.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 76
+
+--- Content ---
+Poder realizar reverso de pagos de manera grupal o por integrante del grupo.
+
+
+======================================== Chunk 57 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.4
+section_id: 3.4.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 61
+
+--- Content ---
+Transferencias entre cuentas pertenecientes al mismo cliente.
+
+
+======================================== Chunk 58 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.5 Transferencia entre otras cuentas que pertenecen a distintos clientes que
+section_id: 3.4.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 48
+
+--- Content ---
+forman parte de la misma institución financiera.
+
+
+======================================== Chunk 59 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.6 Transferencias entre otras instituciones financieras entre cuentas de clientes
+section_id: 3.4.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 95
+
+--- Content ---
+que pertenecen a otras instituciones financieras a través de distintas cámaras de compensación.
+
+
+======================================== Chunk 60 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.7 Transferencias internacionales
+section_id: 3.4.7
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 33
+
+--- Content ---
+transferencias a través de SWIFT.
+
+
+======================================== Chunk 61 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.8
+section_id: 3.4.8
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 57
+
+--- Content ---
+Condonaciones de pago de cuotas con un monto establecido.
+
+
+======================================== Chunk 62 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.9
+section_id: 3.4.9
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 54
+
+--- Content ---
+Poder recibir pago con base en una referencia de pago.
+
+
+======================================== Chunk 63 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.10
+section_id: 3.4.10
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 595
+
+--- Content ---
+Que se pueda aplicar el pago de un crédito grupal de dos formas 1) de manera grupal, es decir que el pago recibido por el Core Bancario el sistema Core lo aplique a cada una de las cuentas de cada integrante del grupo de manera proporcional al monto de crédito solicitado por cada cliente y; 2) de manera individual, que se pueda aplicar un pago de manera directa a la cuenta de un integrante y no de manera grupal; para ello el Core deberá tener la funcionalidad de poder configurar, durante cualquier momento de la vida del crédito, el esquema que se utilizará para la aplicación de los pagos.
+
+
+======================================== Chunk 64 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.11
+section_id: 3.4.11
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 41
+
+--- Content ---
+Creación de referencia de pago, DIE, CIE.
+
+
+======================================== Chunk 65 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.12
+section_id: 3.4.12
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 62
+
+--- Content ---
+Cierre crédito automático el crédito cuando el saldo sea cero.
+
+
+======================================== Chunk 66 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.13
+section_id: 3.4.13
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 72
+
+--- Content ---
+Calcular el monto del Seguro como cargo dependiendo el monto y el plazo.
+
+
+======================================== Chunk 67 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.14
+section_id: 3.4.14
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 90
+
+--- Content ---
+Que se pueda generar una tabla de amortización grupal y una por cada integrante del grupo.
+
+
+======================================== Chunk 68 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.16 Poder consultar el saldo (capital + intereses + penalizaciones) para
+section_id: 3.4.16
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 42
+
+--- Content ---
+liquidar un crédito a una fecha capturada.
+
+
+======================================== Chunk 69 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.17
+section_id: 3.4.17
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 253
+
+--- Content ---
+Para los casos en los cuales los pagos no llegan o se aplican en el orden temporal en que ocurrieron, el sistema deberá permitir la aplicación de pagos que entren con fechas previas a los ya aplicados y reorganizar los pagos en la tabla del del crédito.
+
+
+======================================== Chunk 70 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.18
+section_id: 3.4.18
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 301
+
+--- Content ---
+Para el caso de un pago que salde o liquide la deuda de un crédito, el sistema deberá permitir aplicar el pago, aunque el monto a aplicar exceda el saldo exigible para liquidar el crédito y registrar el excedente para poder generar un informe de estos montos sobrantes y “no aplicados” a los créditos.
+
+
+======================================== Chunk 71 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.4.19
+section_id: 3.4.19
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.4
+is_parent: False
+chunk_size: 225
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección 3.4; es decir, aplicar pagos de manera grupal o individual, reversar pagos, transferencias, etc.
+
+
+======================================== Chunk 72 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.5.1 Gestión préstamos de otras Instituciones Financieras y Fondeadores, para
+section_id: 3.5.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.5
+is_parent: False
+chunk_size: 207
+
+--- Content ---
+recibir préstamos y créditos de instituciones de crédito nacionales o extranjeras, fideicomisos públicos y organismos e instituciones financieras internacionales y cualquier persona moral que desee invertir.
+
+
+======================================== Chunk 73 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.5.2
+section_id: 3.5.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.5
+is_parent: False
+chunk_size: 35
+
+--- Content ---
+Creación y configuración de campos.
+
+
+======================================== Chunk 74 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.5.3
+section_id: 3.5.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.5
+is_parent: False
+chunk_size: 42
+
+--- Content ---
+Poder configurar los estados del préstamo.
+
+
+======================================== Chunk 75 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.5.4
+section_id: 3.5.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.5
+is_parent: False
+chunk_size: 30
+
+--- Content ---
+Alta de clientes corporativos.
+
+
+======================================== Chunk 76 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.5.5
+section_id: 3.5.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.5
+is_parent: False
+chunk_size: 89
+
+--- Content ---
+Asignación de contrato de depósito con la finalidad de otorgar instrumentos de inversión.
+
+
+======================================== Chunk 77 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.5.6
+section_id: 3.5.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.5
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 78 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.1
+section_id: 3.6.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 182
+
+--- Content ---
+Que la solución le permita a VF México, sin depender del proveedor, crear y configurar campos (ANEXO 4) para la captura de la información detallada requerida para creación de grupos.
+
+
+======================================== Chunk 79 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.2
+section_id: 3.6.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 86
+
+--- Content ---
+Poder configurar los estados del grupo dependiendo de la etapa del flujo de operación.
+
+
+======================================== Chunk 80 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.3
+section_id: 3.6.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 87
+
+--- Content ---
+Tipo de Grupo. - Clasificación de grupo, definiendo a qué sector e industria pertenece.
+
+
+======================================== Chunk 81 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.4
+section_id: 3.6.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 85
+
+--- Content ---
+Que cuente con un campo para identificar el número de integrantes que tiene el grupo.
+
+
+======================================== Chunk 82 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.5
+section_id: 3.6.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 70
+
+--- Content ---
+Productos. - Productos de Contratos a los que este grupo es candidato.
+
+
+======================================== Chunk 83 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.6
+section_id: 3.6.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 145
+
+--- Content ---
+Mínimos y máximos. – que se pueda validar el número de integrantes máximos y mínimos que puede tener un grupo dependiendo del producto a otorgar.
+
+
+======================================== Chunk 84 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.7
+section_id: 3.6.7
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 179
+
+--- Content ---
+Transferencia de miembros. – Poder configurar si los miembros de esta categoría de grupos pueden o no trasladarse de un Grupo a otro con saldos pendientes (Préstamos y/o atrasos).
+
+
+======================================== Chunk 85 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.8
+section_id: 3.6.8
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 290
+
+--- Content ---
+Ciclo de Grupo. El sistema deberá tener un campo que se actualice de manera automática por el sistema. El valor que debe contener este campo es el número de créditos principales que el grupo ha contratado. Este valor es independiente del número de ciclos que tenga los integrantes de grupo.
+
+
+======================================== Chunk 86 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.6.9
+section_id: 3.6.9
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.6
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 87 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.7.1 Que la solución tecnológica cumpla con las regulaciones y normativas
+section_id: 3.7.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.7
+is_parent: False
+chunk_size: 865
+
+--- Content ---
+financieras de México e internacionales, incluyendo reportes regulatorios. Entendiéndose por regulaciones básicas en materia de PLD/FT, LGOAAC, LFPDPPP, RLFPDPPP, LFCONDUSEF, Ley y Disposiciones de Transparencia, Código de Comercio, Disposiciones de Carácter General para el Registro de Contratos de Adhesión, Disposiciones de Carácter General para el registro de las comisiones, la cartera total y número de contratos, que deben realizar las entidades financieras. En cuanto a reportes regulatorios de SOFIPO, serían R01 Catálogo mínimo, R03 Inversiones en valores, R04 Cartera de crédito, R08 Captación, R10 Reclasificaciones, R12 Consolidación, R13 Estados financieros, R14 Información cualitativa, R15 Operaciones por servicio, R20 Coeficiente de liquidez, R21 Requerimientos de capital, R24 Información operativa, R26 Información por comisionista, entre otros.
+
+
+======================================== Chunk 88 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.7.2 Creación y configuración de campos regulatorios de identificación y
+section_id: 3.7.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.7
+is_parent: False
+chunk_size: 286
+
+--- Content ---
+conocimiento del cliente (datos generales, detalle de pagos, origen y destino de los recursos) de acuerdo con las Disposiciones en materia de PLD/FT aplicables tanto para SOFOM como SOFIPO, vigentes y los que en su momento se reformen, sean adaptables y no requieran un costo adicional.
+
+
+======================================== Chunk 89 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.7.3
+section_id: 3.7.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.7
+is_parent: False
+chunk_size: 356
+
+--- Content ---
+Extracción de reportes insumo para la actualización de la Metodología de Enfoque Basado en Riesgos (campos específicos: tiempo de residencia en la comunidad, tiempo de experiencia en la actividad económica, frecuencia de pagos, pagos adelantados, instrumento monetario de pagos, canal de pago, municipio donde se realice la operación de pago, entre otros.)
+
+
+======================================== Chunk 90 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.7.4
+section_id: 3.7.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.7
+is_parent: False
+chunk_size: 380
+
+--- Content ---
+Prevención de lavado de dinero, lectura de archivo para actualizar cliente de alto riesgo para que, con independencia del sistema automatizado de PLD/FT, en el Core se plasme una etiqueta con el grado de riesgo con el objetivo de que, las sucursales tengan conocimiento del estatus del cliente y den seguimiento al mismo de acuerdo con lo establecido en el Manual de Cumplimiento.
+
+
+======================================== Chunk 91 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.7.5
+section_id: 3.7.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.7
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 92 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8
+section_id: 3.8
+chunk_type: hierarchical_section
+level: 2
+parent_section: 3
+is_parent: False
+chunk_size: 21
+
+--- Content ---
+Gestión de garantías.
+
+
+======================================== Chunk 93 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.1
+section_id: 3.8.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 64
+
+--- Content ---
+Creación y configuración de campos para el registro de garantía.
+
+
+======================================== Chunk 94 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.2
+section_id: 3.8.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 31
+
+--- Content ---
+Manejo de estatus de garantías.
+
+
+======================================== Chunk 95 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.3
+section_id: 3.8.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 120
+
+--- Content ---
+Alta de garantías, sujeta a la selección del producto y metodología que lo requiera de acuerdo con las políticas de VFM.
+
+
+======================================== Chunk 96 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.4
+section_id: 3.8.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 40
+
+--- Content ---
+Segmentar y definir el tipo de garantía.
+
+
+======================================== Chunk 97 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.5
+section_id: 3.8.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 66
+
+--- Content ---
+Evaluar y determinar su valor nominal y real, fecha de expiración.
+
+
+======================================== Chunk 98 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.6
+section_id: 3.8.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 236
+
+--- Content ---
+La garantía se debe vincular con el cliente y con uno o varios créditos, en el entendido de que puede ser que una garantía avale 2 créditos del mismo cliente o que el otorgante avale los créditos de uno o varios integrantes de un grupo.
+
+
+======================================== Chunk 99 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.7
+section_id: 3.8.7
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 90
+
+--- Content ---
+Visualizar el total de crédito o créditos que está avalando para evaluar el aforo de esta.
+
+
+======================================== Chunk 100 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.9
+section_id: 3.8.9
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 109
+
+--- Content ---
+Que permita generar el documento para su devolución una vez concluida la relación comercial con el otorgante.
+
+
+======================================== Chunk 101 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.10
+section_id: 3.8.10
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 198
+
+--- Content ---
+La fecha de expiración deberá estar ligada a la actualización del expediente del cliente de tal manera que se vaya reflejando su depreciación y/o actualización del valor cuando se encuentre vigente.
+
+
+======================================== Chunk 102 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.8.11
+section_id: 3.8.11
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.8
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 103 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.9.1
+section_id: 3.9.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.9
+is_parent: False
+chunk_size: 113
+
+--- Content ---
+Poder dar registro y seguimiento de las transacciones financieras de VF México tanto como SOFOM como para SOFIPO.
+
+
+======================================== Chunk 104 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.9.4
+section_id: 3.9.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.9
+is_parent: False
+chunk_size: 75
+
+--- Content ---
+Comunicación con un sistema de tercero para la gestión de libros contables.
+
+
+======================================== Chunk 105 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.9.5
+section_id: 3.9.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.9
+is_parent: False
+chunk_size: 32
+
+--- Content ---
+Contabilizar devengados por día.
+
+
+======================================== Chunk 106 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.9.6
+section_id: 3.9.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.9
+is_parent: False
+chunk_size: 42
+
+--- Content ---
+Cálculo de Interés con mora hasta 90 días.
+
+
+======================================== Chunk 107 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.9.7 Reporte
+section_id: 3.9.7
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.9
+is_parent: False
+chunk_size: 74
+
+--- Content ---
+de Intereses por cobrar (Saldo Inicial +Devengados- cobranza=Saldo Final).
+
+
+======================================== Chunk 108 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.10.1
+section_id: 3.10.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.10
+is_parent: False
+chunk_size: 213
+
+--- Content ---
+Permitir calcular un determinado % de préstamos que no se pagarán o sufrirán retraso, contabilizando como gasto al calcular ingresos antes de impuestos, para garantizar la solvencia y capitalización de la empresa.
+
+
+======================================== Chunk 109 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.10.2
+section_id: 3.10.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.10
+is_parent: False
+chunk_size: 25
+
+--- Content ---
+Clasificación de activos.
+
+
+======================================== Chunk 110 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.10.3
+section_id: 3.10.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.10
+is_parent: False
+chunk_size: 21
+
+--- Content ---
+Provisión de activos.
+
+
+======================================== Chunk 111 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.11.1
+section_id: 3.11.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.11
+is_parent: False
+chunk_size: 64
+
+--- Content ---
+Poder crear estados de cuenta para cualquier producto (ANEXO 5).
+
+
+======================================== Chunk 112 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.11.3 Funcionalidad para poder solicitar al Core Bancario que genere un
+section_id: 3.11.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.11
+is_parent: False
+chunk_size: 66
+
+--- Content ---
+Estado de cuenta y extraer los estados de cuenta por medio de API.
+
+
+======================================== Chunk 113 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.11.4
+section_id: 3.11.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.11
+is_parent: False
+chunk_size: 68
+
+--- Content ---
+Detalle de las transacciones y saldo durante un periodo determinado.
+
+
+======================================== Chunk 114 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.1
+section_id: 3.12.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.12
+is_parent: False
+chunk_size: 103
+
+--- Content ---
+Tener los mecanismos para ofrecer a los clientes una manera segura de ahorrar y hacer crecer su dinero.
+
+
+======================================== Chunk 115 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.2.1 Crear cuentas corrientes o de cheques, cuentas de ahorro, certificados
+section_id: 3.12.2.1
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.2
+is_parent: False
+chunk_size: 57
+
+--- Content ---
+de depósito, y otras modalidades de depósito e inversión.
+
+
+======================================== Chunk 116 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.2.2
+section_id: 3.12.2.2
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.2
+is_parent: False
+chunk_size: 72
+
+--- Content ---
+Realizar actividades o transacciones de crédito o débito para la cuenta.
+
+
+======================================== Chunk 117 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.2.3
+section_id: 3.12.2.3
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.2
+is_parent: False
+chunk_size: 52
+
+--- Content ---
+Acumular intereses de crédito o débito en la cuenta.
+
+
+======================================== Chunk 118 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.2.4
+section_id: 3.12.2.4
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.2
+is_parent: False
+chunk_size: 49
+
+--- Content ---
+Capitalizar intereses en los saldos de la cuenta.
+
+
+======================================== Chunk 119 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.2.5
+section_id: 3.12.2.5
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.2
+is_parent: False
+chunk_size: 44
+
+--- Content ---
+Control de gastos y comisiones en la cuenta.
+
+
+======================================== Chunk 120 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.2.6
+section_id: 3.12.2.6
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.2
+is_parent: False
+chunk_size: 38
+
+--- Content ---
+Controlar la inactividad de la cuenta.
+
+
+======================================== Chunk 121 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.2.7
+section_id: 3.12.2.7
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.2
+is_parent: False
+chunk_size: 63
+
+--- Content ---
+Emitir talonarios de cheques o libretas de ahorro de la cuenta.
+
+
+======================================== Chunk 122 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.1
+section_id: 3.12.3.1
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.3
+is_parent: False
+chunk_size: 122
+
+--- Content ---
+Crear y soportar las operaciones relacionadas con los depósitos a la vista, a plazo y a la vista para clientes minoristas.
+
+
+======================================== Chunk 123 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.2
+section_id: 3.12.3.2
+chunk_type: hierarchical_section
+level: 4
+parent_section: 3.12.3
+is_parent: False
+chunk_size: 214
+
+--- Content ---
+Permitir gestionar el ajuste de los intereses por retiros parciales, la anulación de retiros parciales, renovación del depósito para productos de depósito a plazo y el reembolso anticipado con o sin retiro parcial.
+
+
+======================================== Chunk 124 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.2.1
+section_id: 3.12.3.2.1
+chunk_type: hierarchical_section
+level: 5
+parent_section: 3.12.3.2
+is_parent: False
+chunk_size: 35
+
+--- Content ---
+Crear un nuevo acuerdo de depósito.
+
+
+======================================== Chunk 125 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.2.2
+section_id: 3.12.3.2.2
+chunk_type: hierarchical_section
+level: 5
+parent_section: 3.12.3.2
+is_parent: False
+chunk_size: 71
+
+--- Content ---
+Realizar actividades o transacciones de crédito o débito para la cuenta
+
+
+======================================== Chunk 126 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.2.3
+section_id: 3.12.3.2.3
+chunk_type: hierarchical_section
+level: 5
+parent_section: 3.12.3.2
+is_parent: False
+chunk_size: 39
+
+--- Content ---
+Acumular intereses de crédito o débito.
+
+
+======================================== Chunk 127 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.2.4
+section_id: 3.12.3.2.4
+chunk_type: hierarchical_section
+level: 5
+parent_section: 3.12.3.2
+is_parent: False
+chunk_size: 31
+
+--- Content ---
+Control de gastos y comisiones.
+
+
+======================================== Chunk 128 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.2.5
+section_id: 3.12.3.2.5
+chunk_type: hierarchical_section
+level: 5
+parent_section: 3.12.3.2
+is_parent: False
+chunk_size: 33
+
+--- Content ---
+Recepción de depósito a la vista.
+
+
+======================================== Chunk 129 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.3.2.8
+section_id: 3.12.3.2.8
+chunk_type: hierarchical_section
+level: 5
+parent_section: 3.12.3.2
+is_parent: False
+chunk_size: 53
+
+--- Content ---
+Configuración plazo, tasa, pagos, comisiones, cargos.
+
+
+======================================== Chunk 130 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.12.4
+section_id: 3.12.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.12
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 131 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.13.1 Poder gestionar órdenes y transferencia de fondos entre cuentas entre
+section_id: 3.13.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.13
+is_parent: False
+chunk_size: 48
+
+--- Content ---
+VF México hacia otras instituciones financieras.
+
+
+======================================== Chunk 132 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.13.2
+section_id: 3.13.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.13
+is_parent: False
+chunk_size: 40
+
+--- Content ---
+Envío y recepción de pagos otros bancos.
+
+
+======================================== Chunk 133 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.13.3
+section_id: 3.13.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.13
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 134 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.14.1
+section_id: 3.14.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.14
+is_parent: False
+chunk_size: 152
+
+--- Content ---
+Creación automática de flujo de tareas en función de los eventos o estados que se produzcan en el sistema para creación de crédito, prestamos o seguros.
+
+
+======================================== Chunk 135 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.14.2
+section_id: 3.14.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.14
+is_parent: False
+chunk_size: 37
+
+--- Content ---
+Creación manual de tareas pendientes.
+
+
+======================================== Chunk 136 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.14.3
+section_id: 3.14.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.14
+is_parent: False
+chunk_size: 79
+
+--- Content ---
+Ejecución de tareas en función del contexto, basada en una plantilla de tareas.
+
+
+======================================== Chunk 137 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.14.4
+section_id: 3.14.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.14
+is_parent: False
+chunk_size: 76
+
+--- Content ---
+Organización de tareas en función de la fecha de vencimiento y la prioridad.
+
+
+======================================== Chunk 138 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.14.5
+section_id: 3.14.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.14
+is_parent: False
+chunk_size: 53
+
+--- Content ---
+Delegación automática de tareas a otro(s) usuario(s).
+
+
+======================================== Chunk 139 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.14.6
+section_id: 3.14.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.14
+is_parent: False
+chunk_size: 47
+
+--- Content ---
+Reasignación manual de tareas a otros usuarios.
+
+
+======================================== Chunk 140 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.1 Se requiere una cotización asumiendo la disponibilidad de 99.999%,
+section_id: 3.15.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 71
+
+--- Content ---
+otro considerando 99.99% y una con 99.9% de disponibilidad del sistema.
+
+
+======================================== Chunk 141 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.2
+section_id: 3.15.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 45
+
+--- Content ---
+El sistema deberá estar hospedado en la nube.
+
+
+======================================== Chunk 142 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.3
+section_id: 3.15.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 51
+
+--- Content ---
+La solución deberá contar con una propuesta de DRP.
+
+
+======================================== Chunk 143 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.4
+section_id: 3.15.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 58
+
+--- Content ---
+El servicio deberá ser proporcionado bajo un esquema SaaS.
+
+
+======================================== Chunk 144 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.5
+section_id: 3.15.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 107
+
+--- Content ---
+Deseable que la aplicación se pueda acceder por medio de una app móvil con sistema operativo Android y IOS.
+
+
+======================================== Chunk 145 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.6 Detallar los requerimientos mínimos para que pueda operar el sistema
+section_id: 3.15.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 59
+
+--- Content ---
+en los dispositivos móviles y de cómputo del usuario final.
+
+
+======================================== Chunk 146 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.7
+section_id: 3.15.7
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 138
+
+--- Content ---
+Que cuente con un alto nivel de parametrización y flexibilidad para que VF México pueda hacer cambios al Works Flow del proceso operativo.
+
+
+======================================== Chunk 147 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.8
+section_id: 3.15.8
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 58
+
+--- Content ---
+Escalabilidad horizontal y vertical de la infraestructura.
+
+
+======================================== Chunk 148 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.9
+section_id: 3.15.9
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 219
+
+--- Content ---
+El sistema debe generar un log o bitácora que permita que todas las transacciones sean auditables, para poder identificar el usuario que hizo la transacción, fecha, hora, minuto, segundos, descripción de la transacción.
+
+
+======================================== Chunk 149 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.10
+section_id: 3.15.10
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 241
+
+--- Content ---
+Explicar los mecanismos de seguridad física y lógica, con que contará la solución tecnológica propuesta, para prever el robo de datos e información relacionada con los prospectos, clientes y créditos o cualquier otra información del sistema.
+
+
+======================================== Chunk 150 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.11 El proveedor deberá cumplir con los requisitos de ciberseguridad
+section_id: 3.15.11
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 170
+
+--- Content ---
+indicado en el ANEXO 7 “WVI Trusted Partner Criteria (TPC) Form” y en caso de no cubrir alguno deberá proporcionar el plan para mitigarlo y el plazo de su implementación.
+
+
+======================================== Chunk 151 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.12
+section_id: 3.15.12
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 55
+
+--- Content ---
+Que se pueda integrar al Active Directory de VF México.
+
+
+======================================== Chunk 152 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.13
+section_id: 3.15.13
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 265
+
+--- Content ---
+Se cuente con todas las API para poder realizar tareas de alta de datos, extracción de datos o modificación de datos, ya sea para prospectos, clientes, avales, cónyuges, y para cualquier dato de los créditos, cuentas, garantías, grupos, etc. indicado en el ANEXO 8.
+
+
+======================================== Chunk 153 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.14
+section_id: 3.15.14
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 48
+
+--- Content ---
+El sistema debe ser multicompañía y multimoneda.
+
+
+======================================== Chunk 154 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.15 Capacidad de la solución para aceptar nuevas actualizaciones sin
+section_id: 3.15.15
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 35
+
+--- Content ---
+cambio en los desarrollos externos.
+
+
+======================================== Chunk 155 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.16
+section_id: 3.15.16
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 57
+
+--- Content ---
+Capacidad para integrar o eliminar módulos dinámicamente.
+
+
+======================================== Chunk 156 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.17
+section_id: 3.15.17
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 64
+
+--- Content ---
+Capacidad de las diferentes capas para probarse individualmente.
+
+
+======================================== Chunk 157 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.18
+section_id: 3.15.18
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 79
+
+--- Content ---
+Contar con un esquema seguro para el acceso y almacenamiento de la información.
+
+
+======================================== Chunk 158 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.19 Múltiples clústeres, en regiones separadas para asegurando la
+section_id: 3.15.19
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 29
+
+--- Content ---
+continuidad de los servicios.
+
+
+======================================== Chunk 159 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.20 Extracción masiva de datos (ANEXO 9) eficiente y precisa de
+section_id: 3.15.20
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 128
+
+--- Content ---
+información para la generación de informes financieros, análisis de rendimiento, y soporte a la toma de decisiones estratégicas.
+
+
+======================================== Chunk 160 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.21
+section_id: 3.15.21
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 61
+
+--- Content ---
+Manejo de roles y controles de accesos por medio de permisos.
+
+
+======================================== Chunk 161 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.22 Poder configurar una doble autorización para la modificación de
+section_id: 3.15.22
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 127
+
+--- Content ---
+determinados campos que defina VF México o para la visualización de información sensible o confidencial que determine VFMéxico.
+
+
+======================================== Chunk 162 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.15.23 Cumplir con los lineamientos de ciberseguridad e informes de
+section_id: 3.15.23
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.15
+is_parent: False
+chunk_size: 80
+
+--- Content ---
+ciberseguridad que piden las entidades regulatorias de VFMéxico para una SOFIPO.
+
+
+======================================== Chunk 163 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.16.1
+section_id: 3.16.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.16
+is_parent: False
+chunk_size: 42
+
+--- Content ---
+Capacitar el personal usuario del sistema.
+
+
+======================================== Chunk 164 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.16.2
+section_id: 3.16.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.16
+is_parent: False
+chunk_size: 49
+
+--- Content ---
+Capacitar al área de soporte técnico del sistema.
+
+
+======================================== Chunk 165 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.16.3 Proveer el entregamiento para que el administrador del sistema pueda
+section_id: 3.16.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.16
+is_parent: False
+chunk_size: 82
+
+--- Content ---
+realizar las tareas de mantenimiento y configuración requeridos para el día a día.
+
+
+======================================== Chunk 166 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.16.4
+section_id: 3.16.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.16
+is_parent: False
+chunk_size: 98
+
+--- Content ---
+Capacitar a las áreas de desarrollo para el uso de las API y configuraciones técnicas del sistema.
+
+
+======================================== Chunk 167 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.16.5 Entregar manuales de usuario final, de operación, de soporte técnico
+section_id: 3.16.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.16
+is_parent: False
+chunk_size: 31
+
+--- Content ---
+y de mantenimiento del sistema.
+
+
+======================================== Chunk 168 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 3.16.6
+section_id: 3.16.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 3.16
+is_parent: False
+chunk_size: 27
+
+--- Content ---
+Entregar manuales técnicos.
+
+
+======================================== Chunk 169 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.1.1
+section_id: 4.1.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.1
+is_parent: False
+chunk_size: 64
+
+--- Content ---
+Emisión, activación, mantenimiento y monitoreo de transacciones.
+
+
+======================================== Chunk 170 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.1.2
+section_id: 4.1.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.1
+is_parent: False
+chunk_size: 100
+
+--- Content ---
+Gestión de tarjetas interfaz con un sistema tercer para sincronización de procesos correspondientes.
+
+
+======================================== Chunk 171 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.1.3
+section_id: 4.1.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.1
+is_parent: False
+chunk_size: 53
+
+--- Content ---
+Asociación de cuenta con tarjeta de débito o crédito.
+
+
+======================================== Chunk 172 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.1.4
+section_id: 4.1.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.1
+is_parent: False
+chunk_size: 63
+
+--- Content ---
+Pagos de tarjetas de crédito o depósito a la tarjeta de débito.
+
+
+======================================== Chunk 173 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.1.5 Procesamiento eficiente de pagos y transferencias, integrando sistemas de
+section_id: 4.1.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.1
+is_parent: False
+chunk_size: 77
+
+--- Content ---
+pago locales e internacionales, y soportando diversos tipos de transacciones.
+
+
+======================================== Chunk 174 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.1.6
+section_id: 4.1.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.1
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 175 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.2.1 Que permita diseñar, crear, visualización, almacenar, imprimir y enviar
+section_id: 4.2.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.2
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+archivos en PDF por correo electrónico. Se adjunta ejemplo de formatos que se podrían utilizar, ver ANEXO 6 Kit de Formalización.
+
+
+======================================== Chunk 176 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.2.2
+section_id: 4.2.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.2
+is_parent: False
+chunk_size: 67
+
+--- Content ---
+Almacenar documentos, archivos de fuentes externas con formato PDF.
+
+
+======================================== Chunk 177 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.2.4
+section_id: 4.2.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.2
+is_parent: False
+chunk_size: 49
+
+--- Content ---
+Producción automática o ad-hoc de documentos PDF.
+
+
+======================================== Chunk 178 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.2.5
+section_id: 4.2.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.2
+is_parent: False
+chunk_size: 67
+
+--- Content ---
+Almacenamiento de documentos PDF mediante el repositorio integrado.
+
+
+======================================== Chunk 179 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.2.6 Visualización de documentos PDF desde el repositorio directamente en la
+section_id: 4.2.6
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.2
+is_parent: False
+chunk_size: 21
+
+--- Content ---
+aplicación Navegador.
+
+
+======================================== Chunk 180 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.2.7 Envío automático (impresión, correo electrónico, SMS) de documentos PDF
+section_id: 4.2.7
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.2
+is_parent: False
+chunk_size: 115
+
+--- Content ---
+a los canales predefinidos o canales predefinidos o preferidos por el cliente (impresión, correo electrónico, SMS).
+
+
+======================================== Chunk 181 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.2.8
+section_id: 4.2.8
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.2
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+Permitir que un sistema externo pueda realizar por medio de API o WS cualquiera de las funcionalidades descritas en esta sección.
+
+
+======================================== Chunk 182 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.3.1
+section_id: 4.3.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.3
+is_parent: False
+chunk_size: 40
+
+--- Content ---
+Configuración de proveedores de seguros.
+
+
+======================================== Chunk 183 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.3.2 Configuración de pólizas, fechas de expiración y vinculación de contratos
+section_id: 4.3.2
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.3
+is_parent: False
+chunk_size: 44
+
+--- Content ---
+entre la cuenta préstamos como de depósitos.
+
+
+======================================== Chunk 184 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.3.3
+section_id: 4.3.3
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.3
+is_parent: False
+chunk_size: 44
+
+--- Content ---
+Venta de seguros y mantenimiento de seguros.
+
+
+======================================== Chunk 185 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.3.4 Administración pólizas de seguro donde se incluya la emisión, renovación,
+section_id: 4.3.4
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.3
+is_parent: False
+chunk_size: 38
+
+--- Content ---
+cancelación y manejo de reclamaciones.
+
+
+======================================== Chunk 186 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.3.5
+section_id: 4.3.5
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.3
+is_parent: False
+chunk_size: 50
+
+--- Content ---
+Alta Seguro por app de Seguros a producto externo.
+
+
+======================================== Chunk 187 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 4.4.1
+section_id: 4.4.1
+chunk_type: hierarchical_section
+level: 3
+parent_section: 4.4
+is_parent: False
+chunk_size: 88
+
+--- Content ---
+Poder registrar la atención a consultas, quejas y solicitud de servicio de los clientes.
+
+
+======================================== Chunk 188 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 5 LISTA ENTREGABLES REQUERIDOS AL FINAL DEL SERVICIO
+section_id: 5
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 2310
+
+--- Content ---
+La lista de entregables que debe ser requerida al oferente para la implementación del ERP: a. Firma de Contratos: o Contrato de servicios firmado entre VF México y el partner implementador seleccionado. o Contrato de servicios firmado entre VF México y el proveedor del Core Bancario. o Acuerdos de nivel de servicio (SLA) y términos de condiciones detallados. o Fianza del proyecto. b. Instalación de ambientes (DEV, QAS, PROD): o Implementación y configuración de entornos. o Pruebas de rendimiento y validación del entorno. c. Fase de Preparación: o Documento de alcance de la solución. o Plan inicial del proyecto con cronograma e hitos. o Configuración del sistema inicial con mejores prácticas. o Documentación de mejores prácticas listas para usar. o Plan de gestión de riesgos. d. Fase de Exploración: o Documentación de la línea base del sistema. o Informe de análisis de ajuste/gap. o Back log priorizado de tareas pendientes. o Documentación del diseño de deltas. o Plan de liberaciones y Sprints. o Verificación de que los escenarios de solución cumplen con las necesidades del negocio. o Captura y documentación del back log. e. Fase de Realización: o Resultados de cada sprint de desarrollo. o Informes de revisiones de Sprint. o Resultados de pruebas de extremo a extremo (E2E). o Documentación de la configuración operativa. o Solución personalizada y documentada según las necesidades del negocio. f. Fase de Despliegue: o Informes de pruebas técnicas y del sistema (funcionales y no funcionales) proporcionado por el partner implementador o Documentación de preparación organizativa y de producción. o Plan de transición detallado. o Pruebas UAT firmadas por los usuarios o Plan de soporte posterior a la implementación. g. Salida en Productivo: o Informe de gestión del valor obtenido de la solución. o Plan de gestión del ciclo de vida de la aplicación. o Documentación del centro de control de operaciones. o Informe de operaciones en producción. o Plan de adopción de la solución por parte de los usuarios. o Documentación de innovaciones y mejoras continúas aplicadas. h. Capacitación: o Capacitación para los usuarios finales. o Capacitación para la mesa de ayuda. o Manuales de operación para usuario final (español). o Manuales de soporte de operación para la mesa de ayuda (español).
+
+
+======================================== Chunk 189 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 06 de agosto 2024
+section_id: 06
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 40
+
+--- Content ---
+Versión Fecha de versión Descripción V.0
+
+
+======================================== Chunk 190 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 6.1 Fecha de inicio de servicio
+section_id: 6.1
+chunk_type: hierarchical_section
+level: 2
+parent_section: 6
+is_parent: False
+chunk_size: 99
+
+--- Content ---
+La fecha de inicio de la ejecución de las tareas comenzará dependerá de lo acordado en el contrato.
+
+
+======================================== Chunk 191 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 6.2 Duración del servicio
+section_id: 6.2
+chunk_type: hierarchical_section
+level: 2
+parent_section: 6
+is_parent: False
+chunk_size: 204
+
+--- Content ---
+Se solicita al proveedor que especifique en un Roadmap la propuesta donde se muestren las fases y duración de las mismas. Este roadmap estará sujeto a revisión y negociación entre VFMéxico y el proveedor.
+
+
+======================================== Chunk 192 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 07 /08/24
+section_id: 07
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 56
+
+--- Content ---
+Intención de participar Ver anexo 10 llenar formulario A
+
+
+======================================== Chunk 193 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 7.1 Lenguaje Oficial
+section_id: 7.1
+chunk_type: hierarchical_section
+level: 2
+parent_section: 7
+is_parent: False
+chunk_size: 442
+
+--- Content ---
+El lenguaje oficial del servicio es español, siendo que todas las comunicaciones orales y escritas, sesiones de trabajo y documentación funcional y técnica deberán ser producidas en español. Los documentos complementarios y los folletos proporcionados por el Oferente podrán estar redactados en otra lengua, siempre que vayan acompañados de una traducción en español. A efectos de interpretación de la oferta, prevalecerá el lenguaje oficial.
+
+
+======================================== Chunk 194 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 7.2 Localización e Instalaciones
+section_id: 7.2
+chunk_type: hierarchical_section
+level: 2
+parent_section: 7
+is_parent: False
+chunk_size: 218
+
+--- Content ---
+El servicio deberá ser prestado en las instalaciones físicas o virtuales de VF México, algunas actividades podrán ser ejecutadas en otras geografías, bajo acuerdo previo y cuando haya beneficio claro para ambas partes.
+
+
+======================================== Chunk 195 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 7.3 Horario de trabajo
+section_id: 7.3
+chunk_type: hierarchical_section
+level: 2
+parent_section: 7
+is_parent: False
+chunk_size: 145
+
+--- Content ---
+De lunes a viernes de 8:00 am a 5:30 pm (hora de la Ciudad de México) y de acuerdo con el calendario de días laborables de México y de VF México.
+
+
+======================================== Chunk 196 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 8 REQUISITOS DEL PERFIL DE OFERENTE
+section_id: 8
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 650
+
+--- Content ---
+a) Que sea un asociado certificado en la solución propuesta para la implementación de un Core Bancario. b) Que tenga experiencia comprobable implementando las soluciones más idóneas de un Core Bancario que cumplan con las regulaciones y disposiciones mexicanas para una SOFIPO y SOFOM. c) Que cuente con personal que opere en la Ciudad de México, ya que VF México no paga viático. d) Que el personal asignado al proyecto tenga la disponibilidad de trabajar en las instalaciones de Oficina Nacional de VF México. e) Que el personal que asigne al proyecto hable español. f) Que cuenten con el servicio de Nivel de Calidad de Trabajo del Oferente (TPS).
+
+
+======================================== Chunk 197 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 08 /08/24
+section_id: 08
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 67
+
+--- Content ---
+Envío de preguntas por parte del Oferente (pestaña D) Alta Oferente
+
+
+======================================== Chunk 198 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.1 Legislación
+section_id: 9.1
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 216
+
+--- Content ---
+Se requiere que el Oferente se someta a la legislación Federal y local de conocimiento y aplicación para la Ciudad de México, renunciando expresamente a cualquier otra legislación aplicable ya sea local o extranjera.
+
+
+======================================== Chunk 199 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.2 Régimen Fiscal
+section_id: 9.2
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 194
+
+--- Content ---
+Cumplimiento al Régimen Fiscal y requisitos de facturación de observancia forzosa en la legislación mexicana. Absorbiendo los impuestos locales que deriven en el país de residencia del Oferente.
+
+
+======================================== Chunk 200 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.3 Indemnización y relación contractual
+section_id: 9.3
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 177
+
+--- Content ---
+Indemnización a VF México en caso de incumplimientos contractuales. Derecho de garantía, otorgando el Oferente una fianza que será negociada por monto y tiempo por ambas partes.
+
+
+======================================== Chunk 201 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.4 Suspensión de contrato
+section_id: 9.4
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 138
+
+--- Content ---
+Terminación anticipada del contrato por incumplimientos al objeto de este por parte del Oferente sin responsabilidad legal para VF México.
+
+
+======================================== Chunk 202 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.5 Causas de fuerza mayor
+section_id: 9.5
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 160
+
+--- Content ---
+Se pide que el Oferente explícitamente indique que cuenta con un plan de continuidad del negocio y en su caso aplique otorgar derechos de auditoría a VF México.
+
+
+======================================== Chunk 203 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.6 Derechos de propiedad Industrial e Intelectual
+section_id: 9.6
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 101
+
+--- Content ---
+VF México mantiene la propiedad intelectual sobre el proyecto y sus entregables, materia de este RFP.
+
+
+======================================== Chunk 204 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.7 Modificación del contrato
+section_id: 9.7
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 381
+
+--- Content ---
+Cualquier modificación, aclaración, adición o prórroga que se haga en el tema contractual debe solicitarse y justificarse con antelación al vencimiento del plazo de ejecución, debe constar por escrito, contar con la aprobación por parte de VF México, estar suscrita por los representantes legales de las partes y deberá cumplir con las mismas formalidades acordadas en el contrato.
+
+
+======================================== Chunk 205 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.8 Confidencialidad
+section_id: 9.8
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 276
+
+--- Content ---
+La información y documentación que sea suministrada por VF México o sus accionistas, contratistas, trabajadores, etc. en el desarrollo del RFP está sujeta a confidencialidad y en consecuencia sólo podrá ser utilizada para los fines el cabal cumplimiento del presente contrato.
+
+
+======================================== Chunk 206 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.9 Independencia laboral
+section_id: 9.9
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 325
+
+--- Content ---
+La prestación de los servicios y el suministro de los materiales por parte del Oferente serán realizados bajo su total y absoluta responsabilidad, en forma directa y personal, empleando su conocimiento, capacidad, y experiencia. El Oferente actuará por su cuenta con autonomía y sin que exista relación laboral con VF México.
+
+
+======================================== Chunk 207 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.10 Disposiciones de ética empresarial
+section_id: 9.10
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 264
+
+--- Content ---
+Ningún representante, empleado, contratista o agente del Oferente, dará o recibirá comisión, honorario, descuento, regalo, bonificación, o prebenda alguna, como consecuencia de la celebración y ejecución de la consultoría a algún empleado o representante del otro.
+
+
+======================================== Chunk 208 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.11 Origen de ingresos
+section_id: 9.11
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 198
+
+--- Content ---
+El Oferente debe manifestar por escrito que tanto los recursos utilizados en la ejecución del presente RFP como en su momento el contrato, en cuanto a sus ingresos, provienen de actividades lícitas.
+
+
+======================================== Chunk 209 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 9.12 Modelo de contrato
+section_id: 9.12
+chunk_type: hierarchical_section
+level: 2
+parent_section: 9
+is_parent: False
+chunk_size: 137
+
+--- Content ---
+El Oferente se apegará al modelo y condiciones del contrato usual propuesto por VF México, el cual dará origen a la relación contractual.
+
+
+======================================== Chunk 210 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 10 PAGOS, INCENTIVOS, PENALIZACIONES
+section_id: 10
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 1016
+
+--- Content ---
+El pago de los servicios requeridos en el presente Concurso será establecido con base en entregables, los cuales deberán ser propuestos por el oferente usando el formato del ANEXO 10, pestaña “I.-Entregables”, cuyos precios serán negociados durante este proceso de evaluación y que se mantendrán fijos durante la vigencia del contrato. Los precios y pagos descritos serán pactados en Pesos (MXN) Los pagos se harán efectivos dentro de los quince (15) días laborables siguientes a la entrega de la factura correspondiente a los entregables acordados para cada pago recibido y firmado de conformidad por ambas partes; para lo cual el Oferente deberá cumplir con la presentación de los informes correspondientes del período a VF México. Cuando VF México, determine que no se ha cumplido con un entregable en tiempo o forma de acuerdo con su solicitud, éste se lo comunicará por escrito y puede ser causa para la suspensión del pago. Es importante hacerles de su conocimiento que no se realizará el pago de horas extras.
+
+
+======================================== Chunk 211 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 10.1 Forma de pago
+section_id: 10.1
+chunk_type: hierarchical_section
+level: 2
+parent_section: 10
+is_parent: False
+chunk_size: 109
+
+--- Content ---
+El plan de pagos propuesto por VF México será revisado y negociado durante la fase de negociación de este RFP
+
+
+======================================== Chunk 212 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 10.2 Requisitos para Facturación
+section_id: 10.2
+chunk_type: hierarchical_section
+level: 2
+parent_section: 10
+is_parent: False
+chunk_size: 462
+
+--- Content ---
+I. Nombre, denominación o razón social; domicilio y, en su caso, número de identificación fiscal, o su equivalente, de quien lo expide. II. Lugar y fecha de expedición. III. El RFC de la persona a favor de quien se expida y, nombre, denominación o razón social de dicha persona IV. Indicar la cantidad, unidad de medida y clase de bienes o descripción del servicio o uso o goce V. Valor unitario consignado en número e importe total consignado en número o letra.
+
+
+======================================== Chunk 213 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11 BASES DEL CONCURSO
+section_id: 11
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 101
+
+--- Content ---
+Inicio de elaboración de Contrato Inicio del proyecto de VFM Dependerá de lo acordado en el contrato
+
+
+======================================== Chunk 214 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.1 Generales
+section_id: 11.1
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 1462
+
+--- Content ---
+Es obligatorio para cada uno de los numerales e incisos que se describen en esta invitación (incluyendo los documentos anexos), que los Oferentes den una respuesta y explicación claras a todos los requerimientos de VF México. Adicional a la propuesta de solución detallada, el OFERENTE deberá entregar debidamente llenado el ANEXO 10 y 11 que se adjunta a este RFP. Se tendrán en cuenta en la evaluación la calidad de las respuestas, así como la información que se adjunte para sustentar cada punto. En caso de adjudicación, todas las respuestas que presente el OFERENTE para cada uno de los requerimientos de la presente invitación serán parte integral del contrato que se llegare a firmar; por lo tanto, las respuestas y aclaraciones a cada uno de los requerimientos realizados durante el proceso, generarán un compromiso contractual por parte del OFERENTE respecto al cabal cumplimiento de estas en los términos que fueron contestadas y soportadas. Todas las siglas, acrónimos y términos particulares que utilice el OFERENTE en las respuestas deberán ser explicados claramente en un glosario anexo a la oferta. En cualquier caso, si se determina que la explicación o sustento de la respuesta no cumple lo solicitado, este hecho prevalece así la respuesta enuncie su cumplimiento. El valor de la oferta presentada por el OFERENTE deberá incluir todos los bienes y servicios requeridos para cumplir a cabalidad con el objeto y alcance de la presente invitación.
+
+
+======================================== Chunk 215 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.2 Reglas
+section_id: 11.2
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 1291
+
+--- Content ---
+• La respuesta del Oferente debe ser precisa en el momento de entregar (por medios y canales definidos en este RFP) su oferta de servicio y seguir siendo válida durante el resto del proceso de Concurso (según los plazos anteriores). • VF México requiere garantías en cuanto a la coherencia y calidad del personal de los Oferentes para su servicio. • VF México se reserva la capacidad de entrevistar y aprobar al personal clave propuesto por el Oferente y será facultad de VF México que el personal clave de este servicio sea reemplazado a simple petición. • El personal clave no podrá ser retirado del servicio sin el consentimiento de VF México. • El uso de subcontratistas para desempeñar una función designada como personal clave requiere la aprobación de VF México. • Incluya todos los honorarios, gastos e impuestos aplicables asociados con la ejecución completa de este servicio. • Además de la respuesta detalla, el OFERENTE deberá proporcionar un resumen ejecutivo de la propuesta que no debe exceder las 20 páginas, incluidas el ANEXO 10 de RFP. • Proporcione una propuesta de precios desglosada a detalle • Tiempo y Gestión incluidos todos los servicios y costos asociados. • Incluir todos los honorarios e impuestos aplicables asociados con la ejecución completa de este servicio.
+
+
+======================================== Chunk 216 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.3 Invalidez de información previa a esta invitación
+section_id: 11.3
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 129
+
+--- Content ---
+La información contenida en este documento sustituye aquella que pudiese haberse suministrado con anterioridad a esta invitación.
+
+
+======================================== Chunk 217 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.4
+section_id: 11.4
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 304
+
+--- Content ---
+Preparación de la propuesta. El Anexo 10 Formulario de Oferta, adjuntado a este documento, comprende la estructura y el formato con que los Oferentes deben presentar la propuesta. La propuesta deberá ser entregada en formato PDF y el ANEXO 10 al RFP deberá ser entregado en formato PDF y Microsoft Excel.
+
+
+======================================== Chunk 218 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.5 Contactos del proceso
+section_id: 11.5
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 229
+
+--- Content ---
+La propuesta de solución detallada deberá ser enviada por correo electrónico a las siguientes cuentas: ➢ Hector_quintero@visionfund.org ➢ Israel_Ponce@visionfund.org ➢ Blanca_alcantara@visionfund.org ➢ Yan_pastelin@visionfund.org
+
+
+======================================== Chunk 219 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.6 Acuerdo de confidencialidad
+section_id: 11.6
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 1332
+
+--- Content ---
+El Oferente acuerda que toda la información de la cual tenga conocimiento con motivo de la negociación previa, celebración y ejecución del presente documento (en lo sucesivo Información Confidencial) permanecerá como propiedad de VF México mientras que el Oferente (no podrá divulgar o revelar a persona alguna, ni hacer uso inapropiado, de ninguna manera y por ningún medio, en parte o en su totalidad de la Información Confidencial, proporcionada directa o indirectamente por, sus afiliadas, filiales o subsidiarias, sin el consentimiento previo y por escrito de éste. Dicha información tendrá el trato de Información Confidencial y, por lo tanto, solamente podrá ser dada a conocer a los empleados del Prestador que tengan estricta necesidad de conocerla y exclusivamente con el objeto de dar cumplimiento a las obligaciones derivadas del presente documento. La violación o incumplimiento de esta obligación de confidencialidad quedará sujeto a las penalidades de la legislación aplicable. La obligación de confidencialidad descrita subsistirá para las Partes hasta que por mutuo acuerdo se termine por escrito firmado por los representantes legales. VF México se reserva el derecho de rechazar las respuestas en las que los Oferentes de alguna manera limiten, califiquen, confundan o condicionen el cumplimiento en su propuesta.
+
+
+======================================== Chunk 220 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.7 Motivos de Exclusión
+section_id: 11.7
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 172
+
+--- Content ---
+La exclusión se dará si el Oferente entrega información o documentación falsa, no declara conflicto de interés, o por violar aspectos de confidencialidad de la información.
+
+
+======================================== Chunk 221 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.8 Proceso de Evaluación de propuestas
+section_id: 11.8
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 218
+
+--- Content ---
+Las mejores ofertas serán llamadas para presentación y discusión de la propuesta en una reunión en las instalaciones de VF México en Ciudad de México, con vistas a discutir los diferentes puntos de oferta del Oferente.
+
+
+======================================== Chunk 222 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.9 Notificación de la Adjudicación
+section_id: 11.9
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 221
+
+--- Content ---
+VF México, notificará la adjudicación por escrito mediante correo electrónico al representante del Oferente seleccionado que se indique en la respuesta a este RFP. Asimismo, se notificará a los Oferentes no seleccionados.
+
+
+======================================== Chunk 223 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.10 Cancelación de Concurso
+section_id: 11.10
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 1231
+
+--- Content ---
+La anulación puede producirse en los siguientes casos: • Cuando el Concurso haya quedado desierto, es decir, cuando no se haya recibido ninguna oferta o ninguna de las recibidas merezca ser seleccionada desde el punto de vista cualitativo o económico • Cuando los datos técnicos o económicos del proyecto hayan sufrido una modificación fundamental • Cuando circunstancias excepcionales o de fuerza mayor hagan imposible la ejecución normal del proyecto • Cuando todas las ofertas que cumplan los criterios técnicos excedan los recursos financieros disponibles • Cuando se hayan producido irregularidades en el procedimiento, en particular si han entorpecido su desarrollo en condiciones de competencia leal. En ningún caso podrá serle atribuida VF México responsabilidad por cualesquiera daños, incluidos, sin carácter restrictivo, por lucros cesantes, dimanantes o relacionados en cualquier modo con la anulación de un Concurso, incluso en el caso de que VF México hubiere sido advertido de la posibilidad de la interposición de una reclamación por daños y perjuicios. El lanzamiento de un procedimiento de Concurso no supone que VF México contraiga obligación legal alguna de aplicar el programa o ejecutar el proyecto anunciado.
+
+
+======================================== Chunk 224 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.11 Periodo de Validez de las ofertas
+section_id: 11.11
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 74
+
+--- Content ---
+Los Oferentes permanecen comprometidos por sus ofertas durante un plazo de
+
+
+======================================== Chunk 225 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.12 Calendario de Proceso
+section_id: 11.12
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 43
+
+--- Content ---
+ACTIVIDADES FECHA LIMITE Publicación de RFP
+
+
+======================================== Chunk 226 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 11.13 Presentación de Propuesta
+section_id: 11.13
+chunk_type: hierarchical_section
+level: 2
+parent_section: 11
+is_parent: False
+chunk_size: 411
+
+--- Content ---
+El OFERENTE deberá exponer y explicar al comité de evaluación del RFP de VF México su propuesta de solución. La cual se realizará de forma presencial en instalaciones de VF México, ubicadas en Sevilla #40, piso 1, Colonia Juárez, Alcaldía Cuauhtémoc, Ciudad de México, CP 06600. El Oferente contará como máximo 2 horas, para presentar su esquema y plan de trabajo para cumplir con el objeto materia de este RFP.
+
+
+======================================== Chunk 227 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 12 ANEXOS
+section_id: 12
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 460
+
+--- Content ---
+No. Nombre del Anexo Anexo 1 Campos Cliente, Aval y Conyugue Anexo 2 Catálogos Anexo 3 Cuenta de préstamo grupal e individual Anexo 4 Campos Grupo Anexo 5 Estado de cuenta para créditos grupales Anexo 6 Kit de Formalización Anexo 7 WVI Trusted Partner Criteria (TPC) Form Anexo 8 APIS Core Bancario Anexo 9 Layout y Glosario de extracción de datos Anexo 10 RFP-VFM-TI-2024-01 Formulário de Oferta Core Bancário Anexo 11 RFP-VFM-TI-2024-01 Resumen de Evaluación
+
+
+======================================== Chunk 228 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 13 /08/24
+section_id: 13
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 41
+
+--- Content ---
+Envío de respuestas VF México (pestaña D)
+
+
+======================================== Chunk 229 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 16 /08/24
+section_id: 16
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 27
+
+--- Content ---
+RFP recepción de propuestas
+
+
+======================================== Chunk 230 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 17 de octubre 2024
+section_id: 17
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 578
+
+--- Content ---
+Actualización Elaboró Nombre Puesto Héctor Quintero Director de TI Blanca Alcántara Coordinadora de compras Revisó Nombre Puesto Israel Ponce CFO Ramón Guzmán Director de Operaciones Manuel Renato Chinga Zapata Gerente de riesgos Rosalía Meza Contralora Alejandro Torres Avilés Gerente auditor África López Pazos Project Manager Yan Pavel Pastelín Regional Digital Program Manager Arturo Suárez Infrastructure & Information Security Manager Juan Carlos Proaño Regional Operation Director Autorizó Nombre Puesto Eduardo Varón CEO Recepción final de propuesta (en caso de existir)
+
+
+======================================== Chunk 231 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 23 /08/24 al 15/10/24
+section_id: 23
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 22
+
+--- Content ---
+Negociación de ofertas
+
+
+======================================== Chunk 232 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 28 /10/24
+section_id: 28
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 81
+
+--- Content ---
+Negociación final de ofertas (en caso de requerirse) Fecha límite de adjudicación
+
+
+======================================== Chunk 233 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 29 /08/24 al 25/10/24
+section_id: 29
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 57
+
+--- Content ---
+Presentación final de propuestas y evaluación del comité.
+
+
+======================================== Chunk 234 ========================================
+
+--- Metadata ---
+file_name: RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+file_path: /Users/pavankalyannatukula/Documents/DYCSI/ProjectArchitect/Data/RFP's & Proposal's/Vision_Fund/RFP/RFP-VFM-TI-2024 RFP Core Bancario v6.1.pdf
+folder_name: RFP
+section_heading: 120
+section_id: 120
+chunk_type: hierarchical_section
+level: 1
+parent_section: None
+is_parent: True
+chunk_size: 70
+
+--- Content ---
+días a contar desde la fecha límite para la presentación de la oferta.
+
+
