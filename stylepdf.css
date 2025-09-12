@@ -1,0 +1,48 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+/* This defines the header and footer for every page */
+@page {
+    size: A4;
+    margin: 1in;
+
+    @top-left {
+        content: "DYCSI Architect Proposal";
+        font-family: 'Lato', sans-serif;
+        color: #555;
+        font-size: 9pt;
+    }
+
+    @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: 'Lato', sans-serif;
+        color: #555;
+        font-size: 9pt;
+    }
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+h2 {
+    color: #005A9C; /* A professional blue for headings */
+    font-size: 20pt;
+    font-weight: 700;
+    border-bottom: 2px solid #005A9C;
+    padding-bottom: 8px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+p {
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+.section {
+    /* This helps prevent a heading from being left alone at the bottom of a page */
+    page-break-inside: avoid;
+}
