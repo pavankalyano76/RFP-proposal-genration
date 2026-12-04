@@ -1,0 +1,43 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Local datasets and vector databases
+data/private/
+data/raw/
+chroma_db/
+faiss_index/
+*.db
+
+# Model artifacts
+models/
+checkpoints/
+*.pt
+*.pth

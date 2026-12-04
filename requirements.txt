@@ -1,407 +1,419 @@
 --- EXTRACTED REQUIREMENTS ---
-1. Prepare the document by: [None]
-2. Provide the names of personnel involved in the project.
-3. Identify and list all key personnel responsible for implementing and managing the project.
+1. None
+2. Provide the names and titles of the following individuals: Israel Ponce, Ramon Guzman, Manuel Renato Chinga Zapata, Rosalia Meza, Alejandro Torres Avilés, Africa Lopez Pazos, Yan Pavel Pastelín, Arturo Suárez, and Juan Carlos Proaño.
+3. None
 4. What options are available in the market that can meet both the operational and strategic requirements of a Sociedad Financiera de Objeto Múltiple (SOFOM) and a Sociedad Financiera Popular (SOFIPO)?
-5. Can you propose a new Core Banking system that can be configured to accommodate products, methodologies, and branches?
-6. When is the deadline for the new Core Banking system to go live in production? (Answer: October 1, 2025)
-7. What is the proposed Core Banking technology platform?
-8. Is the partner certified in the selected platform?
-9. Does the solution guarantee operational efficiency?
-10. Will the solution ensure regulatory compliance?
-11. Will the solution ensure cybersecurity compliance?
-12. Can the solution guarantee a smooth transition to a modern and scalable platform?
-13. Can the solution integrate with external systems?
-14. Will the solution provide mobile access?
-15. What level of security does the solution offer?
-16. What is the guaranteed availability of the solution (99.99%)?
+5. Can you provide a solution that can be configured to support products, methodologies, and branches?
+6. What is your proposed timeline for the new Core Banking system to be operating in production, given the deadline of October 1, 2025?
+7. Select a Core Banking technology platform.
+8. Partner certified in the selected platform must be guaranteed.
+9. The solution must guarantee operational efficiency.
+10. The partner certified in the platform must ensure regulatory compliance.
+11. The partner certified in the platform must ensure cybersecurity compliance.
+12. Ensure a smooth transition to a modern and scalable platform.
+13. The solution must allow integration with external systems.
+14. The solution must provide mobile access.
+15. The solution must provide a high level of security (99.99%).
+16. The solution must provide high availability (99.99%).
 17. The platform must operate in the cloud.
 18. The platform must be under a SaaS contract.
 19. The platform must manage financial products.
 20. The platform must manage clients.
 21. The platform must manage credits.
 22. The platform must manage guarantees.
-23. The platform must manage payments.
-24. The platform must manage insurance (and any other product that SOFIPO may grant).
-25. The platform must comply with regulatory guidelines required by Mexican regulatory entities.
-26. The platform must comply with cybersecurity guidelines required by Mexican regulatory entities.
-27. The system must allow parameterization and configuration.
-28. The system must have flexibility to create or modify workflows.
-29. The system must be able to perform massive data extraction.
-30. The system must integrate with existing technologies.
-31. The system must integrate with future technologies.
-32. None
-33. What cloud-based and modular Core Banking options are available in the market that can meet both operational and strategic requirements of a SOFOM and a SOFIPO?
-34. Can the proposed solution support complex operations for loans, deposits, massive data extraction, interest accrual, and financial reporting?
-35. Provide a cloud-based technology platform.
-36. The technology platform must be highly modular.
-37. The technology platform should support regulatory issues.
-38. The technology platform should support operational issues.
-39. Support SOFOM and SOFIPO requirements.
-40. Offer the technology platform under a SaaS (Software as a Service) scheme.
-41. Partner with a certified provider to implement the technology platform, following best practices.
-42. Is the proposed Core Banking solution robust?
-43. Should the Core Banking solution be modular?
-44. Should the Core Banking solution support cloud-based operations for a SOFOM and SOFIPO?
-45. Does the Core Banking solution facilitate transaction processing?
-46. Does the Core Banking solution support risk management?
-47. Does the Core Banking solution ensure regulatory compliance?
-48. Can the Core Banking platform continuously adapt to integrate new products and services?
-49. Can the Core Banking platform manage group and individual loans?
-50. Can the Core Banking platform intermediate in the sale of insurance?
-51. Will the Core Banking platform offer services such as savings and remittance payments in the future?
-52. Should the implementation of Core Banking follow agile methodologies?
-53. Should the implementation of Core Banking adhere to recognized best practices for the industry?
-54. Does the management of financial products need to be supported by the proposed Core Banking solution?
-55. Provide product levels for SOFOM and SOFIPO in a hierarchical manner, including parent products and inheritance of attributes to child products.
-56. Allow configuration of "Credit Category" in an enunciative (clear) but not limited way.
-57. Enable configuration of "Transactional Mapping", which should identify different transactional events that allow accurate location of accounting/transactional movements.
-58. Define "Charges" that can be applied according to events within the life cycle of the loan contract, and specify how they will be configured.
-59. Specify how "Penalties" (fees automatically generated by early settlement or interest) will be calculated, including assignment of an interest rate that generates interest on the loan.
-60. Define "Taxes" and charges associated with a Credit, and specify how they will be configured.
-61. Identify other configuration variables for credit products that your system has, and provide details on how these will be configured.
-62. Can you configure hierarchical levels for parent products and inheritance of attributes to child products?
-63. Can you configure on-demand accounts without payment of interest?
-64. Can you configure on-demand accounts with payment of interest and investment?
-65. Can you configure fixed-term investment accounts with payment of principal + interest at the end of the period, without automatic renewal?
-66. Can you configure fixed-term investment accounts with payment of interest at the end of the period and renewal of the principal term?
-67. Can you configure fixed-term investment accounts with immediate availability, interest penalty, plus term withdrawal fee?
-68. Can you categorize products into different categories?
-69. Can you create a transactional mapping structure that identifies different transactional events to locate accounting/transactional movements correctly?
-70. Can you define charges applied according to events within the life cycle of an account contract?
-71. Can you allow accounts to have negative balances (overdraft) and specify limit allocations?
-72. Can you allocate interest rates that generate yields on an account?
-73. Can you define taxes and associated account charges?
-74. What other configuration variables can be collected for collection products in your system?
-75. It shall be possible to configure hierarchy levels.
-76. Parent products and child products must have attributes that inherit from each other.
-77. The system must allow configuration of Category: classification for Protection (Insurance) products.
-78. The system must support Transactional Mapping, which includes a structure that identifies different transactional events.
-79. The system must be able to locate accounting/transactional movements correctly based on the transactional events identified in the Transactional Mapping.
-80. The system must define charges applied for deductible payments for the value of the insurance premium related to claims.
-81. The system must support configuration variables for protection products.
-82. Create fields (APPENDIX 1) to capture detailed information about prospects, clients, guarantors, and spouses.
-83. Capture individual-level information for each of these entities.
-84. Capture legal entity-level information for each of these entities.
-85. What is the name of the client?
-86. Is the client male or female?
-87. What is the client's address?
-88. What is the client's telephone number?
-89. What is the client's email address?
-90. What is the client's marital status?
-91. What is the date of birth for the client?
-92. Where was the client born (state and country)?
-93. Provide official identification documents, including a valid voting card, passport, etc.
-94. What is the client's social security number?
-95. What is the client's RFC (Registro de las Fuerzas del Ejército) number?
-96. What is the client's CURP (Clave Única de Registro de Población) number?
-97. Provide various photos of the client, including INE, address, business, and proof of address, etc.
-98. Where is the client geolocated?
-99. What is the client's profession or trade?
-100. Are there any additional addresses associated with the client?
-101. List the client's employers or employees, along with their industry.
-102. What is the client's income?
-103. What are the client's expenses?
-104. What is the client's cash flow?
-105. Provide information on relationships between clients belonging to the financial institution.
-106. What type of relationship does the client have with the financial institution?
-107. Can you provide credit score information for the client?
-108. Are there any blacklist records associated with the client?
-109. What is the PLD (Political, Legal, and Regulatory) risk level for the client?
-110. How many children are in the household?
-111. How many children does the client have?
-112. Who are the economic dependents of the client?
-113. What type of housing does the client reside in?
-114. Is there any relevant information related to schooling?
-115. What type of disbursement form will be used?
-116. Automatically fill in the field for the number of children in the household based on the sum of economic dependents under 18 years of age.
-117. What is the nationality of the applicant?
-118. What country does the applicant reside in?
-119. What state, municipality, or delegation does the applicant reside in?
-120. What zip code (according to SEPOMEX catalog) does the applicant reside in?
-121. What industry category does the applicant belong to?
-122. What is the economic activity of the applicant?
-123. What are the different stages of the defined flow? (e.g., active-current, active-default, bankrupt, inactive, etc.)
-124. None (no additional clear requirements)
-125. Identify the client's relationship (client, guarantor, or spouse).
-126. Register prospects, clients, endorsements, and spouses.
-127. Maintain registration information.
-128. Categorize customers into an "active group".
-129. Determine which active group a customer belongs to.
-130. What is the number of principal loans that have been granted to the customer?
-131. Modify prospect information in Core Banking using APIs or services.
-132. Modify customer information in Core Banking using APIs or services.
-133. Modify guarantor information in Core Banking using APIs or services.
-134. Modify spouse information in Core Banking using APIs or services.
-135. Allow access to data from configured fields.
-136. Create fields (APPENDIX 3) to capture detailed information required for group and individual loans.
-137. Develop a credit application process that allows configuring the stages required by VF Mexico, including: 
-138. Configure the above-mentioned credit application process for both:
-139. Screens must be able to enter the fields indicated in numeral 3.3.1.
-140. Screens must be able to enter the fields indicated in numeral 3.3.2.1.
-141. Ability to create group contracts.
-142. According to the new number of members, automatically rebuild the amortization table.
-143. Commissions will be applied during the life of the contract.
-144. Calculate the outstanding balance.
-145. The calculation should be based on fixed days per month.
-146. The calculation should be based on the number of days in the month.
-147. What are the methods (API or services) that will be used to integrate with other systems?
-148. Which specific data fields listed in Annex 3 require integration?
-149. What type of loan is being referred to (main loan)?
-150. What is the current status of the main loan (ending)?
-151. How will the payment behavior of the main loan be considered in relation to the new loan?
-152. What is the payment value?
-153. What is the date and time of payment application?
-154. Through which origin was the payment made (bank, TELECOMM, Oxxo, Paynet, etc.)?
-155. What is the payment channel (by treasury designation, by rounding, payment not applied, by credit note)?
-156. What form of payment was used (cash, transfer, card, etc.)?
-157. What is the transaction folio?
-158. Which municipality of application was used?
-159. How much was applied for (itemized amount)?
-160. What is the payment or transaction ID?
-161. What is the payment status?
-162. None
-163. The payment received by the Core Banking system should apply it to each member's account in proportion to the amount of credit requested by each client.
-164. The Core system must be able to apply a payment directly to an individual member's account, not as part of a group.
-165. The Core system must have the functionality to configure the scheme for applying payments at any time during the life of the credit.
-166. Create a payment reference.
-167. Die ( unclear what this refers to, may be related to a specific format or requirement).
-168. CIE ( unclear what this refers to, may be related to a specific format or requirement).
-169. The system should allow the application of payments that have entered with dates prior to those already applied.
-170. The system should reorganize the payments in the credit table.
-171. Allow the payment to be applied even if the amount to be applied exceeds the balance due to liquidate the loan and record the surplus.
-172. Generate a report on surplus amounts and "not applied" to loans.
-173. Allow an external system to perform the following functionalities through API or WS:
-174. The provider must accept credits from domestic credit institutions.
-175. The provider must accept credits from foreign credit institutions.
-176. The provider must accept public trusts.
-177. The provider must accept international financial organizations and institutions.
-178. The provider must accept any legal entity wishing to invest.
-179. Configure fields in Appendix 4 to capture the following detailed information: _______________________________
-180. The configured fields should be used for the creation of groups.
-181. What type of group is this?
-182. To which sector does this group belong?
-183. To which industry does this group belong?
-184. What is the maximum number of members that a group may have?
-185. What is the minimum number of members that a group may have?
-186. How does this requirement vary depending on the product to be awarded?
-187. Can groups transfer from one Group to another?
-188. Is there an outstanding balance of Loans and/or arrears that can be transferred?
-189. What is the number of main credits that the group has contracted?
-190. What international regulations should be complied with regarding reports?
-191. Are LGOAAC, LFPDPPP, RLFPDPPP, LFCONDUSEF, Transparency Law and Provisions, Code of Commerce, General Provisions for the Registration of Adhesion Contracts, and General Provisions for the registration of commissions applicable to financial institutions?
-192. What types of regulatory reports must be submitted by financial institutions (e.g., SOFIPO reports)?
-193. Are there specific requirements for R01 Minimum catalog, R03 Investments in securities, R04 Credit portfolio, R08 Fundraising, R10 Reclassifications, R12 Consolidation, R13 Financial statements, R14 Qualitative information, R15 Transactions by service, R20 Liquidity ratio, R21 Capital requirements, and R24 Operating information?
-194. Are there any specific reporting requirements for R26 Information by broker?
-195. Provide client information (general data).
-196. Detail payments made to the client.
-197. Identify the origin of the resources provided to the client.
-198. Identify the destination of the resources provided to the client.
-199. Ensure that the client data is in accordance with Provisions in the matter of PLD/FT applicable to SOFOM and SOFIPO.
-200. Ensure that the client data is in force (applicable).
-201. Ensure that the client data is adaptable.
-202. Ensure that the client data does not require an additional cost.
-203. Provide information on time of residence in the community.
-204. Share experience in the economic activity.
-205. Specify frequency of payments.
-206. Identify whether advanced payments are made.
-207. State the monetary instrument used for payments.
-208. Determine the payment channel utilized.
-209. Specify the municipality where the payment operation is carried out.
-210. A label with the degree of risk should be included in the Core.
-211. A guarantee may cover 2 credits for the same client.
-212. A guarantee may cover the credits of one member of a group.
-213. A guarantee may cover the credits of several members of a group.
-214. Its depreciation and/or value update is reflected when it is current.
-215. Calculate the balance using the formula: Balance Initial + Accrued - Collection = Final Balance.
-216. Ensure that expenses are accounted for in a way that accurately reflects pre-tax income.
-217. Calculate pre-tax income by considering all expenses, including those that may impact solvency and capitalization.
-218. Maintain the financial solvency of the company.
-219. Ensure the proper capitalization of the company.
-220. Can the solution distribute account statements periodically?
-221. None
-222. The system should be able to accumulate credit or debit interest on an account.
-223. Provide support for withdrawals.
-224. Support deposit renewal for term deposit products.
-225. Allow for early redemption with partial withdrawal option.
-226. Allow for early redemption without partial withdrawal option.
-227. What type of delivery model is required for the service? (Answer: SaaS)
-228. What is the level of parameterization required in the solution?
-229. How much flexibility does the solution need to have to accommodate changes to the Works Flow of the operating process?
-230. Identify the user who made the transaction.
-231. Record the date of the transaction.
-232. Record the hour of the transaction.
-233. Record the minute of the transaction.
-234. Record the seconds of the transaction.
-235. Provide a description of the transaction.
-236. The solution must be able to prevent the theft of data and information related to prospects.
-237. The solution must be able to prevent the theft of data and information related to clients.
-238. The solution must be able to prevent the theft of data and information related to credits or any other information in the system.
-239. Provide the WVI Trusted Partner Criteria (TPC) Form.
-240. If any of the TPC are not covered, provide a plan to mitigate them.
-241. The supplier shall identify the timeframe for implementing the mitigation plan.
-242. Can the system handle data for various entities, including prospects, clients, guarantors, spouses?
-243. Does the system need to support credits, accounts, guarantees, and groups (as indicated in Annex 8)?
-244. Must the system be able to process data for multiple companies?
-245. Is the system required to handle transactions in multiple currencies?
-246. What kind of financial reporting is required?
-247. What type of performance analysis is needed?
-248. What level of strategic decision support is expected?
-249. Configure double authorization for modification of certain fields defined by VF Mexico.
-250. Modify certain fields defined by VF Mexico.
-251. Visualize sensitive or confidential information determined by VF Mexico.
-252. What are the necessary configuration tasks required for day-to-day operations?
-253. Deliver end-user support manual.
-254. Deliver operation support manual.
-255. Deliver technical support manual.
-256. Provide maintenance for the system.
-257. Enable payment systems.
-258. Support various types of transactions.
-259. Allow an external system to perform any of the functionalities described in this section via API or WS.
-260. Enable an external system to perform the functionalities described in this section.
-261. Provide the email address(es) for communication.
-262. What is the method for accessing data from the repository?
-263. What application should be used to access the data from the repository? (Specifically, the Navigator application.)
-264. What are the predefined or preferred communication channels for the customer (print, e-mail, SMS)?
-265. Sign service contract between VF Mexico and the selected implementation partner.
-266. Sign service contract between VF Mexico and the Core Banking provider.
-267. Develop detailed service level agreements (SLAs) and terms of conditions.
-268. Establish a project bond.
-269. Implement and configure DEV, QAS, and PROD environments.
-270. Perform performance testing and validation of the environment.
-271. Create scope of solution document.
-272. Develop initial project plan with timeline and milestones.
-273. Configure system with best practices and document ready-to-use best practices.
-274. Prepare risk management plan.
-275. Document system's baseline.
-276. Conduct fit/gap analysis report.
-277. Prioritize backlog tasks.
-278. Document delta design.
-279. Develop release plan and Sprints.
-280. Verify that solution scenarios meet business needs.
-281. Capture and document backlog.
-282. Provide results of each development sprint.
-283. Prepare sprint review reports.
-284. Conduct end-to-end (E2E) tests and provide test results.
-285. Document operational configuration.
-286. Develop customized and documented solution according to business needs.
-287. Provide technical and system test reports (functional and non-functional).
-288. Prepare organizational and production readiness documentation.
-289. Develop detailed transition plan.
-290. Obtain user acceptance testing (UAT) signatures from users.
-291. Prepare post-implementation support plan.
-292. Develop management report on the value obtained from the solution.
-293. Establish application lifecycle management plan.
-294. Document operations control center.
-295. Provide production operations report.
-296. Develop plan for adoption of the solution by users.
-297. Document innovations and continuous improvements applied.
-298. Provide training for end users.
-299. Provide training for help desk personnel.
-300. Create operating manuals for end users (in Spanish).
-301. Create operation support manuals for help desk personnel (in Spanish).
-302. Specify the phases of the service in a Roadmap.
-303. Specify the duration of each phase in the Roadmap.
-304. Submit the Roadmap for review by VFMéxico.
-305. Be prepared to negotiate the Roadmap with VFMéxico.
-306. All oral and written communications must be produced in Spanish.
-307. Work sessions must be conducted in Spanish.
-308. Functional and technical documentation must be produced in Spanish.
-309. Supplementary documents provided by the Bidder may be drafted in another language, but must be accompanied by a translation into Spanish.
-310. The service must be provided in the physical or virtual facilities of VF Mexico.
-311. Some activities may be executed in other geographies, under previous agreement.
-312. When there is a clear benefit for both parties.
-313. What are the working hours for this procurement?
-314. What is the applicable time zone for these working hours?
-315. Be a certified partner in the proposed solution for the implementation of Core Banking.
-316. Has proven experience implementing the most suitable Core Banking solutions that comply with Mexican regulations and provisions for a SOFIPO and SOFOM.
-317. Has personnel operating in Mexico City, since VF Mexico does not pay per diems.
-318. Personnel assigned to the project are available to work at the VF Mexico National Office facilities.
-319. Personnel assigned to the project speak Spanish.
-320. Have the Bidder's Quality of Work Level (TPS) service.
-321. What tax regimen applies to the application for Mexico City?
-322. Will the bidder be expected to provide an indemnification or contractual relationship?
-323. How will the right of guarantee be handled, including the bond amount and negotiation timeframe?
-324. Under what circumstances can a contract be suspended?
-325. How will force majeure be addressed in the contract?
-326. What are the requirements for industrial and intellectual property rights?
-327. Can the contract be modified? If so, how must modifications be requested, justified, and approved?
-328. Must all information and documentation provided by VF Mexico or its stakeholders remain confidential?
-329. Are there any specific expectations for independence in the workplace?
-330. No representative, employee, contractor, or agent of the Offeror shall give any commission, fee, discount, gift, bonus, or perk whatsoever.
-331. No representative, employee, contractor, or agent of the Offeror shall receive any commission, fee, discount, gift, bonus, or perk whatsoever.
-332. The Offeror must state in writing that both the resources used in the execution of this RFP come from lawful activities.
-333. The Offeror must state in writing that the contract, in due course, will be funded by lawful activities and not involve any illegal or unethical means.
-334. What are the payment terms for services required in this bidding process?
-335. Will prices and payments be negotiated during the evaluation process?
-336. Will prices remain fixed during the term of the contract?
-337. In what currency will payments be made (Mexican Pesos, MXN)?
-338. How often will payments be made (within 15 working days following delivery of the invoice)?
-339. What is required to initiate payment (submission of corresponding reports and signed invoices)?
-340. What happens if a deliverable is not complied with in time or form according to VF Mexico's request?
-341. Will overtime work be paid for?
-342. What information should be included in the form of payment proposed by VF Mexico? (Name, corporate name/address/company number/tax ID number, date of issue, RFC, and unit value)
-343. What is the purpose of including this information in the form of payment?
-344. Provide clear answers and explanations for all of VF Mexico's requirements.
-345. Submit completed APPENDIX 10 and 11 attached to this RFP.
-346. Include quality responses with supporting information for each requirement.
-347. Ensure that submitted answers become an integral part of the contract if awarded.
-348. Clarify any acronyms, abbreviations, or specific terms used in the response with a glossary attached to the bid.
-349. Include all costs and expenses incurred by the bidder in the value of the bid submitted.
-350. Comply with the purpose and scope of this invitation in the goods and services required.
-351. Must the Offeror's response be accurate at the time of delivery and remain valid throughout the remainder of the Solicitation process?
-352. Provide assurances as to the consistency and quality of the Offeror's personnel for their service.
-353. Are key personnel proposed by the Offeror subject to approval by VF Mexico, and may they be replaced upon request?
-354. May not key personnel be removed from service without the consent of VF Mexico.
-355. Does the use of subcontractors to perform a function designated as key personnel require the approval of VF Mexico?
-356. Include all applicable fees, expenses, and taxes associated with the complete performance of this service.
-357. Provide an executive summary of the proposal not exceeding 20 pages, including ANNEX 10 of the RFP.
-358. Provide a detailed price proposal, including all associated services and costs.
-359. Include all applicable fees and taxes associated with the complete performance of this service.
-360. The information provided by the bidders must have been provided prior to this invitation.
-361. The proposal must be prepared according to the structure and format specified in Annex 10 Bid Form, attached hereto.
-362. The proposal must be submitted in PDF format.
-363. ANNEX 10 (Bid Form) must be submitted in both PDF and Microsoft Excel formats.
-364. The detailed solution proposal should be sent by email.
-365. The proposal should be sent to the following email accounts: Yan_pastelin@visionfund.org
-366. Will you keep confidential any information provided by VF Mexico and its affiliates?
-367. May you disclose Confidential Information to anyone?
-368. Under what circumstances may you make inappropriate use of Confidential Information?
-369. Who can be disclosed Confidential Information to, if necessary?
-370. What is the purpose for which Confidential Information can be disclosed?
-371. Will you only disclose Confidential Information to employees who have a strict need to know it?
-372. Are there penalties for violating confidentiality obligations?
-373. For how long will the obligation of confidentiality subsist until it is terminated by mutual agreement in writing signed by legal representatives?
-374. The best offers will be called for presentation and discussion of the proposal in a meeting at VF Mexico's facilities in Mexico City.
-375. What method will VF Mexico use to notify the award (written notification via e-mail)?
-376. To whom will VF Mexico send the written notification?
-377. What information must be included in the written notification for successful Offerors?
-378. How will unsuccessful Offerors be notified?
-379. What are the circumstances under which cancellation of the bidding procedure may occur?
-380. Can no bids have been received, and if so, what does this mean for the selection process?
-381. Are there any fundamental modifications to the project's technical or economic data that would trigger cancellation?
-382. What exceptional circumstances or force majeure would render normal execution of the project impossible?
-383. If all bids meet technical criteria, but exceed available financial resources, is cancellation an option?
-384. Can irregularities in the procedure hinder fair competition and lead to cancellation?
-385. How long does the bidder's commitment to their proposal last after the initial submission deadline? (Answer: 120 days)
-386. Fill out form A (appendix 10) by August 8, 2024.
-387. Submit bidder's questions using Tab D by August 13, 2024.
-388. Submit RFP proposals by August 22, 2024.
-389. Conduct bid analysis from August 23 to October 15, 2024.
-390. Negotiate offers from August 29 to October 25, 2024.
-391. Present final proposals and evaluation by the committee from October 17 to October 25, 2024.
-392. Submit final receipt of proposal (if any) by October 28, 2024.
-393. Conduct final negotiation of bids (if required) from October 28 to November 7, 2024.
-394. Award the contract by August 11, 2024.
-395. Present proposed solution to VF Mexico RFP evaluation committee in person at their facilities within a maximum of 2 hours.
-396. What are the fields required for client information?
-397. Provide catalogs.
-398. What are the group and individual loan account fields?
-399. Describe the group fields.
-400. Provide a statement of account for group loans.
-401. Offer a formalization kit.
-402. What are the criteria for WVI Trusted Partners (TPC Form)?
-403. What is the APIS Banking Core Annex content?
-404. What is the layout and glossary of data extraction?
-405. Complete the RFP-VFM-TI-2024-01 Core Banking Offer Form.
-406. Provide an evaluation summary for RFP-VFM-TI-2024-01.
+23. The platform must process payments.
+24. The platform must offer insurance.
+25. The platform must handle any other product that SOFIPO may grant.
+26. The platform must comply with regulatory guidelines required by Mexican regulatory entities.
+27. The platform must comply with cybersecurity guidelines required by Mexican regulatory entities.
+28. The system must allow for parameterization and configuration.
+29. The system must have the capacity to create or modify workflows.
+30. The system must be able to perform massive data extraction.
+31. The system must integrate with existing technologies.
+32. The system must integrate with future technologies.
+33. None
+34. What cloud-based and modular Core Banking solutions are available in the market that can support complex operations for loans?
+35. What methodologies can meet the operational and strategic requirements of a SOFOM (Sociedad de Organizaciones Financieras Minoristas) and a SOFIPO (Sociedad Financiera Industrial y Pesquera)?
+36. Can you demonstrate how your solution can handle massive data extraction?
+37. How does your solution manage interest accrual?
+38. What financial reporting capabilities do you offer?
+39. By what date are you able to replace our current Core Banking system (September 1, 2025)?
+40. What type of cloud-based technology platform is required (Korean Banking)?
+41. Is the selected platform highly modular?
+42. Does the platform need to support regulatory issues?
+43. Does the platform need to support operational issues?
+44. What type of financial institution does the platform need to support (SOFOM and SOFIPO)?
+45. Will the platform be implemented under a SaaS scheme?
+46. Is a certified partner required in the implementation process?
+47. Are best practices required for the implementation of the selected platform?
+48. Is the proposed Core Banking solution robust?
+49. Is the proposed Core Banking solution modular?
+50. Does the proposed Core Banking solution operate in the cloud?
+51. Can the proposed Core Banking solution support the operations of both SOFOM and SOFIPO?
+52. Does the proposed Core Banking solution facilitate transaction processing?
+53. Does the proposed Core Banking solution support risk management?
+54. Does the proposed Core Banking solution ensure regulatory compliance?
+55. Will the platform continuously adapt to integrate new products and services?
+56. Can the platform manage group and individual loans?
+57. Can the platform intermediate in the sale of insurance?
+58. Will the platform offer services such as savings and remittance payments in the future?
+59. Does the implementation of Core Banking follow agile methodologies?
+60. Are recognized best practices for the industry followed from initial discovery to ongoing operation?
+61. Does the solution manage financial products?
+62. Create product levels for SOFOM and SOFIPO in a hierarchical manner, with parent products and inheritance of attributes to child products.
+63. Allow configuration of Credit Category: product classification in an enunciative but not limited way.
+64. Provide Transactional Mapping: structure that identifies different transactional events to correctly locate accounting/transactional movements.
+65. Define Charges: fees that may be applied according to events within the life cycle of the loan contract.
+66. Develop Penalties: fees automatically generated by early settlement or interest, including interest rate assignment that will generate interest on the loan.
+67. Specify Taxes: definitions of tax and charges associated with the Credit.
+68. Include other configuration variables for credit products that your system has.
+69. Provide a way to configure product hierarchies with parent-child relationships.
+70. Configure attribute inheritance from parent products to child products.
+71. Offer on-demand account configurations without payment of interest.
+72. Offer on-demand account configurations with payment of interest and investment.
+73. Create Fixed Term Investment Accounts with the following options:
+74. Implement a category system for product classification.
+75. Develop Transactional Mapping to identify different transactional events and correctly locate accounting/transactional movements.
+76. Define charges applied according to events within the life cycle of an account contract.
+77. Allow accounts to have negative balances (account overdraft) with limit allocations.
+78. Allocate interest rates to generate yields on accounts.
+79. Define taxes and associated account charges.
+80. Provide other configuration variables for collection products in your system.
+81. Can you configure hierarchy levels?
+82. Can you configure parent products and inheritance of attributes to child products?
+83. What categories can be classified under "Protection" (Insurance) products? (Specifically, what classification or categorization is needed?)
+84. How will transactional mapping be structured to identify different transactional events?
+85. What specific transactional movements need to be located correctly through accounting/transactional mapping?
+86. Can you define and configure charges related to claims for deductible payments?
+87. Are there other configuration variables for protection products that need to be defined in the system?
+88. Create fields to capture detailed information about individuals or legal entities that are prospects, clients, guarantors, or spouses.
+89. The created fields must be able to capture information for credit, fundraising, or protection products.
+90. Provide the client's name.
+91. Specify the client's gender.
+92. Capture the client's address.
+93. Obtain the client's telephone number.
+94. Gather the client's email address.
+95. Record the client's marital status.
+96. Obtain the client's date of birth and place of birth (including state and country).
+97. Collect official identifications (e.g., valid voting card, passport).
+98. Capture the client's social security number.
+99. Gather the client's RFC (whatever that may be).
+100. Capture the client's CURP (whatever that may be).
+101. Collect various photos of the client (including INE, address, business, and proof of address, etc.).
+102. Record geolocation information.
+103. Document the client's profession or trade.
+104. Obtain additional addresses for the client.
+105. Gather information about the client's employers or employees and industry.
+106. Capture income information.
+107. Record expense information.
+108. Collect cash flow information.
+109. Determine if the client has any links to other clients belonging to a financial institution.
+110. Identify the type of relationship/relationship between the client and other clients.
+111. Provide basic data on the customer in terms of "Know your Customer".
+112. Define the customer as a politically exposed person or not.
+113. Perform customer information reviews at a specific frequency.
+114. Capture credit score information.
+115. Check for blacklists.
+116. Determine the PLD (whatever that may be) risk level.
+117. Count the number of children in the household.
+118. Record the number of children.
+119. Identify economic dependents.
+120. Document the type of housing.
+121. Gather schooling information.
+122. What is the type of disbursement form required?
+123. Automatically fill in the field for the number of children in the household based on the sum of economic dependents under 18 years of age.
+124. What is the respondent's nationality?
+125. What is the respondent's country of residence?
+126. What are the respondent's states of residence?
+127. What are the municipalities/delegations of residence?
+128. What is the respondent's zip code (as per SEPOMEX catalog)?
+129. What industry does the respondent belong to?
+130. What economic activity does the respondent engage in?
+131. What are the stages of the defined flow?
+132. What is the relationship between the current stage and the "active" stage?
+133. What is the purpose of the "default" stage?
+134. Is there a specific consequence or action associated with reaching the "bankrupt" stage?
+135. What criteria define an item as being in the "inactive" stage?
+136. Register information about a client's guarantor or spouse.
+137. What is the number of principal loans that have been granted to the customer?
+138. Make modifications to prospects through APIs or services.
+139. Make modifications to customers through APIs or services.
+140. Make modifications to guarantors through APIs or services.
+141. Make modifications to spouses through APIs or services.
+142. Modify data from configured fields in Core Banking.
+143. Create fields to capture detailed information required for group and individual loans.
+144. Configure credit application process stages required by VF Mexico: capture, evaluate, approve, formalize, and disburse.
+145. Apply these configured stages to both group and individual loan processes.
+146. The screens should be able to enter the fields indicated in numeral 3.3.1.
+147. The screens should be able to enter the fields indicated in numeral 3.3.2.1.
+148. The system should allow for the creation of group contracts.
+149. According to the new number of members, ...
+150. Automatically rebuild the amortization table.
+151. What type of commissions will be applied during the life of the contract?
+152. What is the method for calculating outstanding balance?
+153. Is the outstanding balance fixed to specific days per month?
+154. Are the number of days in the month used in the calculation?
+155. What methods will be used to access and retrieve data? (API or services)
+156. Which specific data fields from Annex 3 are subject to being accessed and retrieved?
+157. What type of loan will be based on the payment behavior?
+158. What is the payment value?
+159. What date and time was the payment application made?
+160. Through which origin (bank, TELECOMM, Oxxo, Paynet, etc.) was the payment made?
+161. What is the origin through which the payment channel was used (by treasury designation, by rounding, payment not applied, or by credit note)?
+162. What form of payment was used (cash, transfer, card, etc.)?
+163. What is the transaction folio number?
+164. Which municipality did the application come from?
+165. What is the amount applied (itemized)?
+166. What is the payment or transaction ID?
+167. What is the current payment status?
+168. What financial institutions need to be connected through different clearing houses?
+169. The Core Banking system must apply payments received from each account in proportion to the amount of credit requested by each client.
+170. Payments can be applied directly to an individual member's account, not just in a group manner.
+171. The Core Banking system must have the functionality to configure the payment application scheme at any time during the life of the credit.
+172. The Core Banking system must create a payment reference.
+173. The system shall allow the application of payments that enter with dates prior to those already applied.
+174. The system shall reorganize the payments in the credit table when new payments are applied.
+175. Allow the payment to be applied even if the amount exceeds the balance due.
+176. Record the surplus and generate a report of these surplus amounts.
+177. Generate a report for "not applied" loans.
+178. Allow an external system to perform payment-related functionalities (apply payments, reverse payments, transfers) through API or WS.
+179. Enable individual or group payment applications.
+180. Are credits provided by domestic credit institutions acceptable?
+181. Are credits from foreign credit institutions acceptable?
+182. Are public trusts eligible to provide credits?
+183. Are international financial organizations and institutions eligible to provide credits?
+184. Is any legal entity wishing to invest eligible to provide credits?
+185. Configure fields in APPENDIX 4 to capture detailed information.
+186. Capture information required for the creation of groups.
+187. What type of group is this?
+188. To which sector does this group belong?
+189. To which industry does this group belong?
+190. What are the maximum and minimum numbers of members that a group may have, depending on the product to be awarded?
+191. Can groups transfer from one group to another?
+192. What kind of outstanding balances are allowed to be transferred? (Loans)
+193. What kind of outstanding balances are allowed to be transferred? (Arrears)
+194. What is the required content for this field?
+195. What type of value must be contained in this field (number)?
+196. For what specific entity or unit does this value relate to (main credits)?
+197. Is there a requirement related to how this value is determined or calculated (independent of group members' cycles)?
+198. What are the basic AML/CFT regulations that must be understood?
+199. Which financial institution reports require registration (total portfolio and number of contracts)?
+200. What are the SOFIPO regulatory reports required, specifically?
+201. Provide client information (general data).
+202. Detail payments made to the client.
+203. Identify the origin of resources provided to the client.
+204. Identify the destination of resources provided to the client.
+205. What is the time of residence in the community?
+206. How much experience do you have in the economic activity?
+207. How frequently are payments made?
+208. Are advanced payments made?
+209. What monetary instrument is used for payments?
+210. What is the payment channel?
+211. In which municipality is the payment operation carried out?
+212. Include a label with the degree of risk in the Core.
+213. The label must be included regardless of the automated ML/FT prevention system.
+214. The branches must be aware of the customer's status based on the label.
+215. The branches must follow up on the customer's status according to the provisions of the Compliance Manual.
+216. A guarantee may guarantee 2 credits of the same client.
+217. The grantor may guarantee the credits of one or several members of a group.
+218. Its depreciation is reflected when it is current.
+219. Its value update is reflected when it is current.
+220. Provide a calculation for determining the final balance that takes into account initial and accrued charges, as well as collections.
+221. How should depreciation be treated in financial calculations?
+222. What is the process for accounting for expenses when calculating pre-tax income?
+223. How does this impact the solvency and capitalization of the company?
+224. What functionality is required to distribute account statements periodically?
+225. How often are account statements needed to be distributed?
+226. The system should be able to accumulate credit or debit interest on an account.
+227. Provide functionality for withdrawals from term deposit products.
+228. Offer deposit renewal options for term deposit products.
+229. Support early redemption of term deposit products, with or without partial withdrawal.
+230. The service shall be provided under a Software-as-a-Service (SaaS) scheme.
+231. The system must be able to run on various types of devices (computing devices).
+232. The system should have a high level of parameterization.
+233. The system should have flexibility to allow for changes to the operating process (Works Flow).
+234. Identify the user who made the transaction.
+235. Record the date of the transaction.
+236. Record the hour of the transaction.
+237. Record the minute of the transaction.
+238. Record the seconds of the transaction.
+239. Capture a description of the transaction.
+240. The solution must have features in order to prevent the theft of data and information related to prospects, clients, and credits or any other information in the system.
+241. The supplier shall complete the "WVI Trusted Partner Criteria (TPC) Form".
+242. If any TPC criteria are not covered by the supplier's form, provide a plan to mitigate them.
+243. Provide a timeframe for implementing any mitigation plans.
+244. Whether for prospects, clients, guarantors, spouses, and for any data of the credits, accounts, guarantees, groups, etc. indicated in ANNEX 8.
+245. The system must be multi-company.
+246. The system must be multi-currency.
+247. What type of financial reporting will be required?
+248. What kind of performance analysis will be expected?
+249. Will the solution need to provide strategic decision support?
+250. Configure double authorization for modification of certain fields.
+251. The fields to be configured are those defined by VF Mexico.
+252. Configure double authorization for visualization of sensitive or confidential information.
+253. The information to be visualized as sensitive or confidential is determined by VF Mexico.
+254. What configuration tasks are required for day-to-day operations?
+255. Deliver end-user support manual.
+256. Deliver operation support manual.
+257. Deliver technical support manual.
+258. Provide maintenance for the system.
+259. Enable payment systems.
+260. Support various types of transactions.
+261. Enable an external system to perform any of the functionalities described in this section via API or WS.
+262. What email format should be used?
+263. The procurement system must allow users to access data directly from a repository.
+264. What are the predefined or preferred communication channels for the customer (print, email, SMS)?
+265. Sign a service contract between VF Mexico and the selected implementation partner.
+266. Sign a service contract between VF Mexico and the Core Banking provider.
+267. Establish detailed service level agreements (SLAs) and terms of conditions.
+268. Provide a project bond.
+269. Implement and configure DEV, QAS, PROD environments.
+270. Perform performance testing and validation of each environment.
+271. Create a scope of solution document.
+272. Develop an initial project plan with timeline and milestones.
+273. Establish the initial system configuration with best practices.
+274. Document best practices ready to use.
+275. Develop a risk management plan.
+276. Document the system's baseline.
+277. Prepare a fit/gap analysis report.
+278. Prioritize backlog tasks.
+279. Document delta design.
+280. Create a release plan and Sprints.
+281. Verify that solution scenarios meet business needs.
+282. Capture and document backlog.
+283. Provide results of each development sprint.
+284. Submit sprint review reports.
+285. Offer end-to-end (E2E) test results.
+286. Document operational configuration.
+287. Develop customized and documented solution according to business needs.
+288. Provide technical and system test reports (functional and non-functional).
+289. Prepare organizational and production readiness documentation.
+290. Develop a detailed transition plan.
+291. Obtain UAT tests signed by users.
+292. Create a post-implementation support plan.
+293. Produce a management report on the value obtained from the solution.
+294. Develop an application lifecycle management plan.
+295. Document operations control center.
+296. Prepare production operations report.
+297. Plan for adoption of the solution by users.
+298. Document innovations and continuous improvements applied.
+299. Provide training for end users.
+300. Offer training for help desk personnel.
+301. Develop operating manuals for end users (Spanish).
+302. Create operation support manuals for help desk personnel (Spanish).
+303. Specify the phases of service in a Roadmap.
+304. Specify the duration of each phase in the Roadmap.
+305. Submit the Roadmap for review by VFMéxico.
+306. Be prepared to negotiate the proposal with VFMéxico based on their feedback.
+307. All oral and written communications must be produced in Spanish.
+308. All work sessions must be conducted in Spanish.
+309. Functional documentation must be produced in Spanish.
+310. Technical documentation must be produced in Spanish.
+311. Supplementary documents provided by the Bidder may be drafted in a language other than Spanish, but must be accompanied by a translation into Spanish.
+312. The service must be provided in the physical or virtual facilities of VF Mexico.
+313. Some activities may be executed in other geographies under previous agreement.
+314. There must be a clear benefit for both parties.
+315. What are the working hours for Monday through Friday?
+316. In what timezone do these working hours apply (Mexico City time)?
+317. How does this impact the business day calendar in Mexico?
+318. Is certified as a partner for the implementation of a Core Banking solution?
+319. Has proven experience implementing suitable Core Banking solutions that comply with Mexican regulations and provisions for SOFIPO and SOFOM.
+320. Has personnel operating in Mexico City.
+321. Assigns personnel to work at VF Mexico National Office facilities.
+322. Assigns personnel who speak Spanish.
+323. Has the Bidder's Quality of Work Level (TPS) service.
+324. What tax regimen applies to the application for Mexico City?
+325. Is indemnification and contractual relationship governed by any specific rules or regulations?
+326. What bond must the Bidder provide, and how will it be negotiated (amount and time)?
+327. Under what circumstances can a contract be suspended?
+328. How are force majeure events handled in this RFP?
+329. Who owns industrial and intellectual property rights related to this contract?
+330. Can the contract be modified? If so, what are the rules for modification (requesting, justifying, approving, signing)?
+331. What confidentiality obligations apply to information and documentation provided by VF Mexico or its affiliates?
+332. Are there any independence requirements for workers in the workplace?
+333. No representative of the Offeror shall give any commission, fee, discount, gift, bonus, or perk whatsoever to an employee or representative of the other party.
+334. No representative of the Offeror shall receive any commission, fee, discount, gift, bonus, or perk whatsoever from an employee or representative of the other party.
+335. State in writing that both the resources used in the execution of this RFP come from lawful activities.
+336. State in writing that the resources used in the due course of the contract, in terms of income, come from lawful activities.
+337. Payment for services will be established based on deliverables, which must be proposed by the bidder using the format in APPENDIX 10, tab "I.-Deliverables".
+338. Prices and payments will be negotiated during this evaluation process.
+339. Payments will remain fixed during the term of the contract.
+340. Payments will be made within fifteen (15) working days following the delivery of the invoice corresponding to the deliverables agreed for each payment received and signed in conformity by both parties.
+341. The Offeror must submit the corresponding reports of the period to VF Mexico.
+342. If a deliverable is not complied with in time or form according to its request, VF Mexico may suspend payment.
+343. Overtime will not be paid.
+344. The payment plan proposed by VF Mexico will be reviewed and negotiated during the negotiation phase of this RFP.
+345. Payment invoices must include:
+346. What are VF Mexico's requirements for each item described in this invitation, including attached documents?
+347. Submit a completed Appendix 10 with your bid.
+348. Submit a completed Appendix 11 with your bid.
+349. Provide clear answers and explanations to support each point in the response.
+350. Include all relevant information to justify each answer.
+351. Ensure that responses are of high quality.
+352. If awarded, incorporate all submitted answers into the contract signed between VF Mexico and the BIDDER.
+353. Confirm that the answers and clarifications provided during the process will be a contractual commitment for the BIDDER.
+354. Clearly explain any acronyms, abbreviations, or specific terms used in the responses with a glossary attached to the bid.
+355. Verify that the explanation or support for each response complies with the request.
+356. If non-compliance is determined, prioritize this fact over any conflicting statement in the response.
+357. Include all costs and expenses incurred by the BIDDER in the value of their submitted bid.
+358. Ensure that the submitted bid covers all goods and services required to fully comply with the purpose and scope of the invitation.
+359. Is the Offeror's response accurate at the time of delivery?
+360. Will the response remain valid throughout the remainder of the Solicitation process?
+361. Can the Offeror assure the consistency and quality of its personnel for this service?
+362. Are key personnel proposed by the Offeror subject to interview and approval by VF Mexico?
+363. Can VF Mexico replace key personnel upon request?
+364. Must consent be obtained from VF Mexico before removing key personnel from service?
+365. Does the use of subcontractors to perform a function require approval from VF Mexico?
+366. Shall all applicable fees, expenses, and taxes associated with the complete performance of this service be included?
+367. Shall an executive summary of the proposal (not exceeding 20 pages) be provided, including Annex 10 of the RFP?
+368. Shall a detailed price proposal (including time and management services and costs) be provided?
+369. Shall all applicable fees and taxes associated with the complete performance of this service be included in the proposal?
+370. Information provided prior to this invitation must have been available to the public.
+371. What information has been provided prior to this invitation? (Note: This is not a clear requirement, so I've output "None" for the next two items)
+372. None
+373. The proposal preparation must follow the structure and format in Annex 10 Bid Form.
+374. The proposal must be submitted in PDF format.
+375. The ANNEX 10 to the RFP must be submitted in PDF format.
+376. The ANNEX 10 to the RFP must be submitted in Microsoft Excel format.
+377. Send the detailed solution proposal by email to the following account: Yan_pastelin@visionfund.org.
+378. The Offeror agrees that all Confidential Information shall remain the property of VF Mexico.
+379. The Offeror may not disclose or reveal Confidential Information to any person, nor make inappropriate use of it.
+380. The Offeror must obtain prior written consent from VF Mexico before disclosing Confidential Information directly or indirectly.
+381. Confidential Information can only be disclosed to Provider's employees who have a strict need to know it and exclusively for the purpose of complying with obligations hereunder.
+382. Violation or breach of confidentiality shall be subject to penalties under applicable legislation.
+383. The obligation of confidentiality described above shall subsist until terminated by mutual agreement in writing signed by legal representatives.
+384. VF Mexico reserves the right to reject responses if Offerors limit, qualify, mislead, or condition compliance in their proposal.
+385. The Bidder must not submit false information or documentation.
+386. The Bidder must declare conflict of interest.
+387. Exclusion will occur if the Bidder violates confidentiality aspects of the information.
+388. Willingness to present and discuss the proposal in a meeting at VF Mexico's facilities in Mexico City.
+389. VF Mexico will notify the award in writing by e-mail to the selected Offeror's representative indicated in the response to this RFP.
+390. Unsuccessful Offerors will be notified.
+391. What are the circumstances under which the bidding procedure may be cancelled?
+392. Is the bidding procedure considered unsuccessful if no bids are received, and if not, what constitutes a "worthy" bid?
+393. Under what conditions have the technical or economic data of the project undergone a fundamental modification that would warrant cancellation?
+394. Are there any exceptional circumstances or force majeure events that would make the normal execution of the project impossible, leading to cancellation?
+395. If all bids meeting technical criteria exceed available financial resources, is the bidding procedure cancelled?
+396. What irregularities in the procedure constitute grounds for cancelling the contest and potentially hindering fair competition?
+397. How long will bidders be required to remain bound by their bids after submitting their proposal?
+398. Fill out form A (Appendix 10) by August 8, 2024.
+399. Submit bidder's question submissions (Tab D) by August 13, 2024.
+400. Submit proposals to the RFP by August 22, 2024.
+401. Conduct bid analysis from August 23, 2024 to October 15, 2024.
+402. Negotiate offers from August 29, 2024 to October 25, 2024.
+403. Present proposed solution and explain it to the evaluation committee on-site at VF Mexico's facilities by November 11, 2024.
+404. Provide a maximum of 2 hours for presenting the outline and work plan to comply with the subject matter of this RFP.
+405. Final receipt of proposal (if any) by October 28, 2024.
+406. Final negotiation of bids (if required) from October 28, 2024 to November 7, 2024.
+407. Award deadline: August 11, 2024.
+408. What are the required fields for client, guarantor, and spouse?
+409. Provide catalogs.
+410. What are the required fields for group and individual loan accounts?
+411. What are the required fields for groups?
+412. What is the format of the statement of account for group loans?
+413. What is the Formalization Kit?
+414. What are the criteria for being a WVI Trusted Partner?
+415. What is the APIS Banking Core?
+416. What is the layout and glossary for data extraction?
+417. Complete the RFP-VFM-TI-2024-01 Core Banking Offer Form.
+418. Provide an Evaluation Summary for RFP-VFM-TI-2024-01.

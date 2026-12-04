@@ -18,6 +18,9 @@ from langchain_ollama import OllamaLLM
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
+from llama_index.core import VectorStoreIndex
+from llama_index.vector_stores.chroma import ChromaVectorStore
+
 from jinja2 import Environment, FileSystemLoader
 from weasyprint import HTML, CSS
 
@@ -86,7 +89,7 @@ def extract_requirements(llm: OllamaLLM, rfp_sections: list[dict], status_file_p
     
     # Ensure total_sections is not zero to avoid division errors
     if total_sections == 0:
-        print("✅ No sections to process.")
+        logging.info("✅ No sections to process.")
         return []
 
     for i, section in enumerate(rfp_sections):
@@ -111,9 +114,9 @@ def extract_requirements(llm: OllamaLLM, rfp_sections: list[dict], status_file_p
             # Now, write the correctly formatted string to the file
             f.write(requirements_as_string)
     except Exception as e:
-        print(f"Could not write requirements.txt file: {e}")
+        logging.info(f"Could not write requirements.txt file: {e}")
 
-    print(f"✅ Extracted {len(all_requirements)} total requirements.")
+    logging.info(f"✅ Extracted {len(all_requirements)} total requirements.")
     return all_requirements
 
 # Add status_file_path and start_progress as arguments
@@ -124,7 +127,7 @@ def generate_proposal_outline(llm: OllamaLLM, requirements: list[str]) -> str:
     """
     Uses an LLM to generate a persuasive proposal outline based on RFP requirements.
     """
-    print("Phase 2: 🏛️  Architecting a new, persuasive proposal outline...")
+    logging.info("Phase 2: 🏛️  Architecting a new, persuasive proposal outline...")
 
     outline_prompt = ChatPromptTemplate.from_template(
         """
@@ -165,9 +168,9 @@ def generate_proposal_outline(llm: OllamaLLM, requirements: list[str]) -> str:
         with open('proposal_outline.txt', 'w', encoding='utf-8') as f:
             f.write("--- GENERATED PROPOSAL OUTLINE ---\n\n")
             f.write(proposal_outline)
-        print("✅ Proposal outline saved to proposal_outline.txt")
+        logging.info("✅ Proposal outline saved to proposal_outline.txt")
     except Exception as e:
-        print(f"❌ Could not save proposal outline to file: {e}")
+        logging.info(f"❌ Could not save proposal outline to file: {e}")
     # --- END OF NEW CODE ---
 
    
@@ -186,7 +189,7 @@ def map_requirements_to_outline(
     """
     Embeds, clusters, and maps requirements to the new proposal outline.
     """
-    print("Phase 3: 🗺️  Mapping requirements to the new outline via clustering...")
+    logging.info("Phase 3: 🗺️  Mapping requirements to the new outline via clustering...")
     
     # 1. Parse the new outline headings from the markdown string
     outline_headings = re.findall(r'^##\s*(.*)', outline, re.MULTILINE)
@@ -225,7 +228,7 @@ def map_requirements_to_outline(
     final_mapping = {heading: [] for heading in outline_headings}
     
     if not cluster_centroids:
-        print("Warning: Could not form any requirement clusters. Mapping will be empty.")
+        logging.info("Warning: Could not form any requirement clusters. Mapping will be empty.")
         return final_mapping
         
     cluster_ids = list(cluster_centroids.keys())
@@ -240,11 +243,11 @@ def map_requirements_to_outline(
             best_cluster_id = cluster_ids[best_cluster_idx]
             final_mapping[heading].extend(clustered_requirements[best_cluster_id]['reqs'])
     
-    print("✅ Requirements successfully mapped to new sections.")
+    logging.info("✅ Requirements successfully mapped to new sections.")
     return final_mapping
 
 
-
+'''
 def write_proposal_content(
     llm: OllamaLLM,
     vector_store: Chroma,
@@ -253,7 +256,7 @@ def write_proposal_content(
     """
     Writes the proposal content section by section based on the new outline and mapped requirements.
     """
-    print("Phase 4: ✍️  Writing proposal content using enhanced RAG...")
+    logging.info("Phase 4: ✍️  Writing proposal content using enhanced RAG...")
     
     final_proposal = {}
     
@@ -323,7 +326,7 @@ def write_proposal_content(
         retrieved_proposal_nodes = specific_proposal_retriever.invoke(aggregated_query)
         
         if not retrieved_proposal_nodes:
-            print("   -> Could not find corresponding proposal content. Skipping.")
+            logging.info("   -> Could not find corresponding proposal content. Skipping.")
             continue
             
         # Format the context from multiple retrieved documents
@@ -337,7 +340,95 @@ def write_proposal_content(
         })
         
         final_proposal[heading] = generated_section
-        print(f"✓ Response for '{heading}' generated.")
+        logging.info(f"✓ Response for '{heading}' generated.")
+        
+    return final_proposal
+
+'''
+
+def write_proposal_content(
+    llm: OllamaLLM,
+    rfp_collection: chromadb.Collection,
+    proposal_collection: chromadb.Collection,
+    embed_model: HuggingFaceEmbeddings,
+    mapped_content: dict[str, list[str]]
+) -> dict[str, str]:
+    """
+    Writes proposal content using a precise, single-hop RAG process by leveraging
+    pre-linked metadata between RFP questions and proposal answers.
+    """
+    logging.info("Phase 4: ✍️  Writing proposal content using enhanced RAG...")
+    
+    final_proposal = {}
+    
+    # Set up LlamaIndex vector store and retriever for RFPs on the fly
+    rfp_vector_store = ChromaVectorStore(chroma_collection=rfp_collection)
+    rfp_index = VectorStoreIndex.from_vector_store(rfp_vector_store, embed_model=embed_model)
+    rfp_retriever = rfp_index.as_retriever(similarity_top_k=1)
+    
+    writer_prompt = ChatPromptTemplate.from_template(
+    """
+    You are an expert proposal writer for the organization DYCSI. Your response should be professional, confident, and reflect the voice and expertise of DYCSI.
+    Your task is to write a cohesive and persuasive proposal section titled "{section_title}".
+    This section must fully address these key client requirements:
+    ---
+    {aggregated_requirements}
+    ---
+    Synthesize information from the following examples from our DYCSI knowledge base to write your response. Create a comprehensive and compelling response that directly addresses the client's needs.
+    Knowledge Base Context:
+    ---
+    {context}
+    ---
+    Draft the complete proposal section for "{section_title}" now, writing as a representative of DYCSI:
+    """
+    )
+    writer_chain = writer_prompt | llm | StrOutputParser()
+
+    for heading, requirements in mapped_content.items():
+        if not requirements:
+            logging.info(f"⏭️  Skipping section '{heading}' as it has no mapped requirements.")
+            continue
+            
+        logging.info(f"\n✍️  Generating response for section: '{heading}'...")
+        aggregated_query = f"Address the following points for the section '{heading}':\n" + "\n".join(f"- {r}" for r in requirements)
+
+        # --- NEW RETRIEVAL LOGIC ---
+        # 1. Find the most similar past RFP question
+        retrieved_rfp_nodes = rfp_retriever.retrieve(aggregated_query)
+        
+        if not retrieved_rfp_nodes:
+            logging.warning("   -> No similar past RFP questions found. Skipping.")
+            continue
+
+        best_past_rfp_chunk = retrieved_rfp_nodes[0].node
+        logging.info(f"   -> Found similar past question in project: '{best_past_rfp_chunk.metadata.get('project_name')}'")
+
+        # 2. Extract the pre-linked proposal answer ID from the metadata
+        linked_answer_id = best_past_rfp_chunk.metadata.get("matched_proposal_answer_id")
+        
+        if not linked_answer_id:
+            logging.warning("   -> Past question found, but it has no linked answer. Skipping.")
+            continue
+            
+        # 3. Perform a direct, precise lookup in the proposal collection using the ID
+        retrieved_answer = proposal_collection.get(ids=[linked_answer_id])
+        
+        if not retrieved_answer or not retrieved_answer.get('documents'):
+            logging.warning(f"   -> Could not retrieve answer with ID: {linked_answer_id}. Skipping.")
+            continue
+            
+        final_context = retrieved_answer['documents'][0]
+        # --- END OF NEW LOGIC ---
+
+        # Generate the section content with the high-quality context
+        generated_section = writer_chain.invoke({
+            "section_title": heading,
+            "aggregated_requirements": "\n".join(f"- {r}" for r in requirements),
+            "context": final_context
+        })
+        
+        final_proposal[heading] = generated_section
+        logging.info(f"✓ Response for '{heading}' generated.")
         
     return final_proposal
 
@@ -408,7 +499,7 @@ def save_proposal_to_pdf(proposal_data: dict, filename: str):
     Saves a proposal dictionary to a beautifully formatted PDF using a Jinja2
     HTML template and WeasyPrint.
     """
-    print(f"\n📄 Formatting and exporting proposal to {filename}...")
+    logging.info(f"\n📄 Formatting and exporting proposal to {filename}...")
     try:
         # Set up the Jinja2 environment to load templates from the current directory
         env = Environment(loader=FileSystemLoader('.'))
@@ -429,10 +520,10 @@ def save_proposal_to_pdf(proposal_data: dict, filename: str):
         # Use WeasyPrint to render the HTML and CSS into a PDF
         HTML(string=html_out, base_url='.').write_pdf(filename, stylesheets=[CSS("style.css")])
         
-        print(f"✅ Professional proposal successfully saved to '{filename}'")
+        logging.info(f"✅ Professional proposal successfully saved to '{filename}'")
 
     except Exception as e:
-        print(f"❌ An error occurred during PDF generation: {e}")
+        logging.info(f"❌ An error occurred during PDF generation: {e}")
 
 
 def _update_status(status_file_path, progress, message):
@@ -440,7 +531,7 @@ def _update_status(status_file_path, progress, message):
     with open(status_file_path, 'w') as f:
         json.dump({"progress": progress, "message": message}, f)
 
-
+'''
 def generate_full_proposal(rfp_path: str, output_path: str, status_file_path: str):
     """
     The main pipeline, now with progress reporting.
@@ -477,4 +568,58 @@ def generate_full_proposal(rfp_path: str, output_path: str, status_file_path: st
 
     except Exception as e:
         _update_status(status_file_path, -1, f"{str(e)}")
+
+
+#DYLD_FALLBACK_LIBRARY_PATH=$(brew --prefix)/lib uvicorn main:app --reload --no-access-log
+#http://localhost:3000
+'''
+
+def generate_full_proposal(rfp_path: str, output_path: str, status_file_path: str):
+    """
+    The main pipeline, updated to use the new two-collection RAG architecture.
+    """
+    try:
+        _update_status(status_file_path, 5, "Initializing models and DB connections...")
+        # --- Initial setup ---
+        embed_model = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+        llm = OllamaLLM(model="llama3:8b", timeout=300)
+        
+        # --- NEW: Connect to your persistent ChromaDB client and get both collections ---
+        db_client = chromadb.PersistentClient(path="./chroma_db_linked_v2") # Use the correct path
+        
+        rfp_collection = db_client.get_collection("rfp_documents")
+        proposal_collection = db_client.get_collection("proposal_documents")
+        logging.info("✅ Successfully connected to RFP and Proposal vector collections.")
+        
+        _update_status(status_file_path, 20, "Parsing RFP document...")
+        rfp_sections = parse_rfp_document(rfp_path)
+
+        _update_status(status_file_path, 40, "Extracting atomic requirements...")
+        all_reqs = extract_requirements(llm, rfp_sections, status_file_path, 40)
+
+        _update_status(status_file_path, 60, "Architecting proposal outline...")
+        raw_outline = generate_proposal_outline(llm, all_reqs)
+        new_outline = clean_and_format_outline(raw_outline)
+
+        _update_status(status_file_path, 70, "Mapping requirements to outline...")
+        mapped_content = map_requirements_to_outline(all_reqs, new_outline, embed_model)
+        
+        _update_status(status_file_path, 80, "Writing proposal content with enhanced RAG...")
+        # --- NEW: Call the updated function with the correct arguments ---
+        generated_proposal = write_proposal_content(
+            llm, 
+            rfp_collection, 
+            proposal_collection, 
+            embed_model, 
+            mapped_content
+        )
+
+        _update_status(status_file_path, 95, "Saving final PDF document...")
+        save_proposal_to_pdf(generated_proposal, output_path)
+
+        _update_status(status_file_path, 100, "Complete")
+
+    except Exception as e:
+        logging.error(f"An error occurred in the pipeline: {e}", exc_info=True)
+        _update_status(status_file_path, -1, f"Error: {str(e)}")
 

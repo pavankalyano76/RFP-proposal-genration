@@ -2,6 +2,8 @@
 import os
 import uuid
 import shutil
+import logging
+from fastapi import FastAPI, UploadFile, File, BackgroundTasks
 from pathlib import Path
 from fastapi import FastAPI, UploadFile, File, BackgroundTasks
 from fastapi.responses import JSONResponse, FileResponse
@@ -9,6 +11,24 @@ from fastapi.middleware.cors import CORSMiddleware # Import CORS middleware
 
 # Import the main function from your orchestrator script
 from Orchestrate import generate_full_proposal
+
+class EndpointFilter(logging.Filter):
+    def __init__(self, paths_to_exclude: list[str]):
+        super().__init__()
+        self._paths_to_exclude = paths_to_exclude
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        message = record.getMessage()
+        return all(path not in message for path in self._paths_to_exclude)
+
+# Define the list of API paths you want to hide from the logs
+paths_to_hide = ["/get-status"]
+
+# Add the filter to the Uvicorn access logger
+logging.getLogger("uvicorn.access").addFilter(EndpointFilter(paths_to_hide))
+
+# --- NEW: Silence the noisy httpx logger from LangChain/Ollama ---
+logging.getLogger("httpx").setLevel(logging.WARNING)
 
 # --- FastAPI App Initialization ---
 app = FastAPI()

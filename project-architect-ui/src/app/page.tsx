@@ -4,6 +4,8 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { Upload, CheckCircle2 } from 'lucide-react';
 
+
+
 interface JobStatus {
   progress: number;
   message: string;

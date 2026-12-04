@@ -1,0 +1,113 @@
+/* style.css */
+
+/* --- Import Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Inter:wght@400;500;700&display=swap');
+
+/* --- Root Variables for Easy Theming --- */
+:root {
+    --primary-color: #4A90E2; /* A professional blue */
+    --secondary-color: #F5A623; /* A contrasting orange/gold */
+    --background-color: #F0F2F6; /* Light gray background */
+    --card-background-color: #FFFFFF; /* White for cards */
+    --text-color: #333333;
+    --subtle-text-color: #666666;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Main App Body --- */
+/* This targets the main block container of the Streamlit app */
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- App Header Styling --- */
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background-color: var(--card-background-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+.header h1 {
+    font-family: 'Roboto', sans-serif;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+.header p {
+    color: var(--subtle-text-color);
+    font-size: 1.1rem;
+}
+
+/* --- General Card Styling --- */
+.card {
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-top: 2rem;
+    border: 1px solid #E0E0E0;
+}
+.card h2, .card h3, .card h1 {
+    color: var(--text-color);
+    font-family: 'Roboto', sans-serif;
+}
+
+/* --- Specific Card Sections --- */
+.upload-card h1, .upload-card h2, .upload-card h3 {
+    text-align: center;
+}
+.status-card {
+    border-top: 5px solid var(--secondary-color);
+}
+.result-card {
+    border-top: 5px solid var(--primary-color);
+    text-align: center;
+}
+
+/* --- Button Styling --- */
+/* Targets Streamlit's primary button */
+.stButton button {
+    font-size: 1rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+.stButton button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- File Uploader Styling --- */
+.stFileUploader {
+    padding: 1rem;
+    background-color: #FAFAFA;
+    border: 2px dashed #CCCCCC;
+    border-radius: var(--border-radius);
+}
+.stFileUploader label {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+/* --- Progress Bar Styling --- */
+.stProgress > div > div > div > div {
+    background-image: linear-gradient(90deg, #4A90E2, #78C3F3);
+}
+
+/* --- Footer Styling --- */
+.footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 1rem;
+    color: var(--subtle-text-color);
+}
